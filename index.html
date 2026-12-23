@@ -646,6 +646,45 @@
   .work-grid.small .work-card h3{font-size:0.92rem;}
   .work-grid.small .work-meta{padding:0.8rem 0.9rem 1rem;}
   @media (min-width:1000px){ .work-grid.three{grid-template-columns:repeat(3,1fr);} .work-grid.small{grid-template-columns:repeat(5,1fr);} }
+  /* ---------- FILMS (AI animation player) ---------- */
+  #films{border-top:1px solid var(--line); border-bottom:1px solid var(--line); background:var(--surface);}
+  .films-grid{
+    --film-w:clamp(15rem, calc((100svh - 13rem) * 0.5625), 23rem);
+    display:grid; grid-template:"head player" auto "how player" 1fr / minmax(0,1fr) var(--film-w); column-gap:clamp(2.5rem,7vw,6rem);
+  }
+  .films-text{grid-area:head;}
+  .films-how{grid-area:how;}
+  .films-text h2{font-family:var(--font-display); text-transform:uppercase; font-size:clamp(2rem,5vw,3.4rem); line-height:0.95; margin-top:0.35em;}
+  .films-lede{color:var(--ink-soft); font-size:1.1rem; max-width:44ch; margin:1.3rem 0 2rem;}
+  .films-how{list-style:none; margin:0; padding:0; border-top:1px solid var(--line); max-width:34rem;}
+  .films-how li{padding:1rem 0; border-bottom:1px solid var(--line);}
+  .films-how b{display:block; font-family:var(--font-cond); font-weight:400; text-transform:uppercase; letter-spacing:0.02em; font-size:1.1rem; line-height:1.2; margin-bottom:0.3rem;}
+  .films-how span{color:var(--ink-soft); font-size:0.95rem; line-height:1.55;}
+  .film-player{grid-area:player; width:100%; max-width:var(--film-w); align-self:center;}
+  .film-screen{position:relative; aspect-ratio:9/16; overflow:hidden; border-radius:14px; background:#121310;}
+  .film-screen video{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block;}
+  .film-tap{position:absolute; inset:0; width:100%; border:0; padding:0; background:transparent; cursor:pointer; display:grid; place-items:center;}
+  .film-tap i{width:4rem; height:4rem; border-radius:50%; background:rgba(18,19,16,0.72); display:grid; place-items:center; opacity:0; transition:opacity .25s;}
+  .film-tap i::after{content:""; border-style:solid; border-width:0.7rem 0 0.7rem 1.15rem; border-color:transparent transparent transparent #F3F1E6; margin-left:0.25rem;}
+  .film-player.is-paused .film-tap i{opacity:1;}
+  .film-tap:focus-visible{outline-offset:-5px;}
+  .film-sound{position:absolute; right:0.7rem; bottom:0.7rem; min-height:44px; border:0; border-radius:999px; padding:0 1.1em; cursor:pointer; background:rgba(18,19,16,0.8); color:#F3F1E6; font-family:var(--font-mono); font-size:0.72rem; letter-spacing:0.08em; text-transform:uppercase;}
+  .film-segs{display:flex; gap:4px; margin-top:0.35rem;}
+  .film-segs button{flex:1; height:28px; padding:0; border:0; background:transparent; cursor:pointer; display:flex; align-items:center;}
+  .film-segs span{display:block; width:100%; height:4px; border-radius:4px; background:var(--line); overflow:hidden;}
+  .film-segs span::after{content:""; display:block; height:100%; background:var(--matcha); transform:scaleX(var(--p,0)); transform-origin:left;}
+  .film-bar{display:flex; align-items:center; justify-content:space-between; gap:1rem; margin-top:0.3rem;}
+  .film-now{min-width:0;}
+  .film-now small{display:block; font-family:var(--font-mono); font-size:0.68rem; letter-spacing:0.08em; color:var(--ink-soft);}
+  .film-now b{display:block; font-family:var(--font-cond); font-weight:400; text-transform:uppercase; font-size:1.05rem; line-height:1.2;}
+  button.film-next{flex:none; border:0; cursor:pointer; min-height:44px;}
+  @media (max-width:860px){
+    .films-grid{grid-template:"head" auto "player" auto "how" auto / minmax(0,1fr); row-gap:2rem;}
+    .films-lede{margin-bottom:0;}
+    .films-how{max-width:none;}
+    .film-player{justify-self:center;}
+  }
+
   /* ---------- RESULTS ---------- */
   #results{border-bottom:1px solid var(--line);}
   .kpis{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1px; background:var(--line); border:1px solid var(--line);}
@@ -723,6 +762,34 @@
       <p class="hero-quote">I make products look like they have a personality problem, in a good way.</p>
     </div>
     <div class="scroll-cue"><span class="bar"></span> Scroll</div>
+  </section>
+
+  <section id="films">
+    <div class="wrap films-grid">
+      <div class="films-text">
+        <span class="eyebrow">AI Animation &middot; Short films</span>
+        <h2>I built<br>the studio.</h2>
+        <p class="films-lede">Anyone can type a prompt and hope. I built my own AI animation studio with Claude, packaged as a custom skill: a story goes in, a finished film comes out. The slime insisted on starring.</p>
+      </div>
+      <ul class="films-how">
+        <li><b>Drawn in code</b><span>Every character, set and camera move is 3D, drawn frame by frame in Three.js.</span></li>
+        <li><b>Voices that stick to the script</b><span>AI voices perform the lines, speech recognition checks each one against the script, and the mouths follow the audio.</span></li>
+        <li><b>Music with manners</b><span>Composed in code, and it goes quiet when someone's talking. Captions, titles and the final edit run themselves too.</span></li>
+        <li><b>Change one line, keep the film</b><span>The cast looks the same in every episode, and I can swap a line, a face or a camera angle without starting over. No per-video generation fees, so I can test a lot of hooks fast.</span></li>
+      </ul>
+      <div class="film-player" id="filmPlayer" role="group" aria-label="AI animated short films">
+        <div class="film-screen">
+          <video id="filmVid" src="a/films/one-hire.mp4" poster="a/films/one-hire.webp" muted playsinline controls preload="none" aria-label="One hire, an AI animated short film with captions"></video>
+          <button class="film-tap" id="filmTap" type="button" aria-label="Pause film" hidden><i></i></button>
+          <button class="film-sound" id="filmSound" type="button" hidden>Sound on</button>
+        </div>
+        <div class="film-segs" id="filmSegs"><button type="button" data-film="one-hire" data-title="One hire" aria-label="Play film 1: One hire"><span></span></button><button type="button" data-film="ghosted-by-creators" data-title="Ghosted by creators" aria-label="Play film 2: Ghosted by creators"><span></span></button><button type="button" data-film="slime-honest-review" data-title="Slime: an honest review" aria-label="Play film 3: Slime: an honest review"><span></span></button><button type="button" data-film="outreach-in-the-wild" data-title="Outreach in the wild" aria-label="Play film 4: Outreach in the wild"><span></span></button><button type="button" data-film="outreach-emergency" data-title="Outreach emergency" aria-label="Play film 5: Outreach emergency"><span></span></button><button type="button" data-film="every-chair" data-title="Every chair" aria-label="Play film 6: Every chair"><span></span></button><button type="button" data-film="the-whole-team" data-title="The whole team" aria-label="Play film 7: The whole team"><span></span></button><button type="button" data-film="every-floor" data-title="Every floor" aria-label="Play film 8: Every floor"><span></span></button></div>
+        <div class="film-bar">
+          <div class="film-now" aria-live="polite"><small id="filmCount">1 / 8</small><b id="filmTitle">One hire</b></div>
+          <button class="pill-btn film-next" id="filmNext" type="button">Play next <span class="ring" aria-hidden="true">&rarr;</span></button>
+        </div>
+      </div>
+    </div>
   </section>
 
   <section id="results">
@@ -1028,6 +1095,58 @@
     } else {
       revealAll();
     }
+
+    /* AI films: autoplay muted in view, stop once scrolled past, roll on to the next one */
+    (function(){
+      var player = document.getElementById('filmPlayer');
+      if (!player) return;
+      var vid = document.getElementById('filmVid'), tap = document.getElementById('filmTap'), sound = document.getElementById('filmSound');
+      var segs = [].slice.call(document.querySelectorAll('#filmSegs button'));
+      var title = document.getElementById('filmTitle'), count = document.getElementById('filmCount');
+      var at = 0, inView = false, wants = !reduced && 'IntersectionObserver' in window;
+      vid.removeAttribute('controls'); tap.hidden = sound.hidden = false;
+      vid.muted = true;
+
+      function paint(){
+        player.classList.toggle('is-paused', vid.paused);
+        tap.setAttribute('aria-label', vid.paused ? 'Play film' : 'Pause film');
+        sound.textContent = vid.muted ? 'Sound on' : 'Sound off';
+      }
+      function play(){
+        var p = vid.play();
+        if (p) p.catch(function(err){
+          if (err.name !== 'NotAllowedError') return;
+          if (!vid.muted) { vid.muted = true; vid.play().catch(paint); } else { paint(); }
+        });
+      }
+      function sync(){ if (wants && inView && !document.hidden) play(); else vid.pause(); }
+      function show(i){
+        at = (i + segs.length) % segs.length;
+        var b = segs[at];
+        vid.poster = 'a/films/' + b.dataset.film + '.webp';
+        vid.src = 'a/films/' + b.dataset.film + '.mp4';
+        vid.setAttribute('aria-label', b.dataset.title + ', an AI animated short film with captions');
+        title.textContent = b.dataset.title;
+        count.textContent = (at + 1) + ' / ' + segs.length;
+        segs.forEach(function(s, k){
+          s.firstChild.style.setProperty('--p', k < at ? 1 : 0);
+          if (k === at) s.setAttribute('aria-current', 'true'); else s.removeAttribute('aria-current');
+        });
+        wants = true; sync();
+      }
+      tap.addEventListener('click', function(){ wants = vid.paused; if (wants) inView = true; sync(); });
+      sound.addEventListener('click', function(){ vid.muted = !vid.muted; if (!vid.muted) { wants = true; inView = true; sync(); } paint(); });
+      document.getElementById('filmNext').addEventListener('click', function(){ inView = true; show(at + 1); });
+      segs.forEach(function(b, i){ b.addEventListener('click', function(){ inView = true; show(i); }); });
+      vid.addEventListener('ended', function(){ show(at + 1); });
+      vid.addEventListener('timeupdate', function(){ if (vid.duration) segs[at].firstChild.style.setProperty('--p', vid.currentTime / vid.duration); });
+      ['play', 'pause', 'volumechange'].forEach(function(n){ vid.addEventListener(n, paint); });
+      document.addEventListener('visibilitychange', sync);
+      if ('IntersectionObserver' in window) {
+        new IntersectionObserver(function(es){ inView = es[es.length - 1].isIntersecting; sync(); }, { threshold:0.35 }).observe(vid);
+      }
+      paint();
+    })();
 
     /* footer background video */
     var footerEl = document.querySelector('footer#contact');
@@ -1470,7 +1589,7 @@ function readTime(t){return Math.min(6500,1800+t.length*55);}
 function say(t){if(muted||t===lastLine)return;var now=performance.now(),urgent=reactNow||zoomingNow||now-clickT<450;
   if(!urgent&&now<holdUntil){pendT=t;clearTimeout(pendTimer);pendTimer=setTimeout(function(){var x=pendT;pendT=null;if(x)say(x);},holdUntil-now+20);return;}
   pendT=null;clearTimeout(pendTimer);lastLine=t;holdUntil=now+readTime(t);bubble.classList.add('hide');clearTimeout(hideT);setTimeout(function(){bubble.textContent=t;bubble.classList.remove('hide');if(touchy)hideT=setTimeout(function(){bubble.classList.add('hide')},readTime(t)+600);},180);}
-var LINES=[['.hero','Hi!! I\'m a slime. Fatima designs, draws, codes and directs. I mostly just jiggle.'],['#results','These numbers are real. I checked. With my eyes. I have two.'],['#work','her work!! emails, creators, websites, shoots. click a card, I dare you.'],['#process','Thirty hours of drawing in ten seconds. I can\'t even hold a pencil.'],['#now','what she\'s working on right now. fresh out the oven. careful, it\'s hot.'],['#services','Shopify pages, AI shoots, Klaviyo. She\'s good. I\'m biased. And green.'],['#about','Psychology degree. She knows why you buy things. She knows why I\'m sticky.'],['#contact','Email her. Do it. I\'ll wait. I\'m a slime, I have time.']];
+var LINES=[['.hero','Hi!! I\'m a slime. Fatima designs, draws, codes and directs. I mostly just jiggle.'],['#films','That\'s me!! In all eight. I do my own stunts.'],['#results','These numbers are real. I checked. With my eyes. I have two.'],['#work','her work!! emails, creators, websites, shoots. click a card, I dare you.'],['#process','Thirty hours of drawing in ten seconds. I can\'t even hold a pencil.'],['#now','what she\'s working on right now. fresh out the oven. careful, it\'s hot.'],['#services','Shopify pages, AI shoots, Klaviyo. She\'s good. I\'m biased. And green.'],['#about','Psychology degree. She knows why you buy things. She knows why I\'m sticky.'],['#contact','Email her. Do it. I\'ll wait. I\'m a slime, I have time.']];
 var MAD=[['hey.','excuse me?','ow. rude.','who keeps touching me'],['HEY. stop.','I\'m telling Fatima','I am NOT a stress ball','do that again and see what happens'],['I\'m literally a slime what do you WANT','I bite. (I don\'t have teeth) (I\'ll figure it out)','my therapist will hear about this','you\'re on thin ice. I\'m on a portfolio.'],['THAT\'S IT.','I\'m so mad I\'m turning red','*aggressive jiggling*','I have NEVER been so disrespected']];
 var FAINT=['oh no... the clicking... it\'s too much...','tell Fatima... she was a great designer...','*dramatically faints*','I see a light... it\'s a hover state...','goodbye cruel portfolio'];
 var REVIVE=['jk I\'m fine','I\'m back. did you miss me','that was a test. you failed.','resurrected. still mad.'];
