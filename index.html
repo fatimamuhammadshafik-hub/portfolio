@@ -392,7 +392,7 @@
   .hero-quote::before{content:"\201C";} .hero-quote::after{content:"\201D";}
 
   .scroll-cue{
-    position:absolute; bottom:1.6rem; left:clamp(1.25rem,4vw,3rem);
+    position:absolute; bottom:1.6rem; right:clamp(1.25rem,4vw,3rem);
     font-family:var(--font-mono); font-size:0.75rem; letter-spacing:0.15em; text-transform:uppercase;
     color:var(--ink-soft); display:flex; align-items:center; gap:0.6rem;
   }
@@ -527,6 +527,12 @@
     letter-spacing:0.1em; text-transform:uppercase; color:var(--ink-soft); margin-bottom:1rem;
     opacity:1; transition:opacity .6s ease;
   }
+  /* the footer text sits on a photo: a soft glow in the page colour keeps it readable */
+  .play-hint, .foot-cta a.mail, .foot-links a, .foot-meta{text-shadow:0 0 14px var(--bg), 0 0 14px var(--bg);}
+  .foot-media::after{background:linear-gradient(180deg, color-mix(in srgb, var(--bg) 15%, transparent) 0%, color-mix(in srgb, var(--bg) 60%, transparent) 50%, var(--bg) 97%);}
+  footer .play-hint, footer .foot-links a, footer .foot-meta, footer .foot-cta a.mail{color:var(--ink);}
+  footer .foot-cta a.mail{border-bottom-color:currentColor;}
+  footer .foot-links a:hover, footer .foot-cta a.mail:hover{color:var(--matcha);}
   footer.is-playing .play-hint{opacity:0; pointer-events:none;}
   .foot-cta h2{
     font-family:var(--font-display); text-transform:uppercase; font-size:clamp(2.4rem,8vw,5.5rem);
@@ -608,8 +614,6 @@
     .foot-cta a.mail{font-size:1.05rem; word-break:break-all; display:inline-block; color:var(--ink); border-bottom-color:currentColor;}
     /* keep the footer text readable by softening the whole photo, not boxing the text */
     .foot-media::after{background:linear-gradient(180deg, transparent 0%, color-mix(in srgb, var(--bg) 62%, transparent) 38%, color-mix(in srgb, var(--bg) 74%, transparent) 70%, var(--bg) 100%);}
-    .foot-cta h2, .foot-cta a.mail, .foot-links a, .foot-meta{text-shadow:0 0 14px var(--bg), 0 0 5px var(--bg);}
-    .foot-links a, .foot-meta{color:var(--ink);}
     .foot-links{justify-content:center; gap:1rem 1.3rem; flex-wrap:wrap;}
     .foot-meta{justify-content:center; text-align:center; margin-top:2.8rem;}
     .pill-btn{max-width:100%; min-height:44px; padding:0.6em 0.55em 0.6em 0.9em; font-size:0.75rem; letter-spacing:0.04em; line-height:1.15; white-space:normal; text-align:left;}
