@@ -1412,8 +1412,24 @@
   .fx-dh h3{font-family:var(--font-display);font-size:clamp(1.4rem,3vw,2rem);text-transform:uppercase;margin:0;line-height:1}
   #about .about-portrait img{transition:filter .1s linear}
   @media (max-width:820px){.fx-head,.fx-process{grid-template-columns:1fr}.fx-pip canvas{width:80px;height:95px}.fx-pip{gap:2px;right:10px}.fx-bubble{max-width:250px;font-size:.8rem;line-height:1.3;padding:7px 10px;margin-bottom:6px;border-radius:12px 12px 12px 3px}.fx-peek{display:none}}
-  @media (min-width:821px) and (max-width:1439.98px){.fx-pip{left:4px;bottom:4px;gap:0}.fx-pip canvas{width:100px;height:112px}.fx-bubble{max-width:300px;font-size:.85rem;line-height:1.3;padding:8px 11px;margin-bottom:8px}}
-  @media (min-width:1440px){.fx-pip{flex-direction:column-reverse;align-items:flex-start;gap:0}.fx-bubble{max-width:calc((100vw - 1180px)/2 + 24px);margin-bottom:-22px;font-size:.88rem;padding:9px 10px}}
+  /* computers: the bubble has a tail that points at the slime */
+  @media (min-width:821px){
+    .fx-bubble{position:relative;border-radius:14px;font-size:.88rem;line-height:1.35;padding:9px 12px}
+    .fx-bubble::after{content:'';position:absolute;width:11px;height:11px;background:var(--surface);border:solid var(--ink);border-width:0 1px 1px 0}
+  }
+  /* beside it, level with its face */
+  @media (min-width:821px) and (max-width:1439.98px){
+    .fx-pip{left:4px;bottom:4px;gap:6px}
+    .fx-pip canvas{width:100px;height:112px}
+    .fx-bubble{max-width:300px;margin-bottom:10px}
+    .fx-bubble::after{left:-6.5px;bottom:15px;transform:rotate(135deg)}
+  }
+  /* centred above it, in the empty margin */
+  @media (min-width:1440px){
+    .fx-pip{left:8px;width:calc((100vw - 1180px)/2 + 32px);max-width:240px;flex-direction:column-reverse;align-items:center;gap:0}
+    .fx-bubble{max-width:100%;margin-bottom:-14px;text-align:center}
+    .fx-bubble::after{left:50%;bottom:-6.5px;transform:translateX(-50%) rotate(45deg)}
+  }
   @media (prefers-reduced-motion:reduce){.fx-sheet,.fx-lb,.fx-wall img,.fx-peek{transition:none}}
 </style>
 
@@ -1427,7 +1443,7 @@
   <div class="fx-lbnav"><button class="fx-btn" type="button" id="fxPrev">Prev</button><span id="fxCount"></span><button class="fx-btn" type="button" id="fxNext">Next</button></div>
 </div>
 <div class="fx-peek" id="fxPeek" aria-hidden="true"><img alt=""></div>
-<div class="fx-pip" id="fxPip"><canvas id="fxPipCanvas" aria-label="A silly green slime guide. Tap it to poke it." role="button" tabindex="0"></canvas><div class="fx-bubble" id="fxBubble" aria-live="polite">Hi!! I'm a slime. Fatima designs, draws, codes and directs. I mostly just jiggle.</div></div>
+<div class="fx-pip" id="fxPip"><canvas id="fxPipCanvas" aria-label="A silly green slime guide. Tap it to poke it." role="button" tabindex="0"></canvas><div class="fx-bubble" id="fxBubble" aria-live="polite">Hi!! I'm a slime. Fatima designs, draws, codes and directs. I mostly just wobble.</div></div>
 
 <template id="fxProcessTpl">
   <div class="fx-process reveal" id="process">
@@ -1632,11 +1648,11 @@ function follow(t,ms){var mine=scene;setTimeout(function(){if(mine!==scene||hush
 function listen(){var on=sounding();if(on){clearLines();clearTimeout(hideT);bubble.classList.add('hide');}else if(loud)quietUntil=performance.now()+1500;loud=on;}
 ['play','playing','pause','ended','volumechange','emptied'].forEach(function(n){document.addEventListener(n,listen,true);});
 lastLine=bubble.textContent;topicNow='.hero';shownAt=performance.now();
-var LINES=[['.hero','Hi!! I\'m a slime. Fatima designs, draws, codes and directs. I mostly just jiggle.'],['#films','That\'s me!! In all eight. I do my own stunts.'],['#results','These numbers are real. I checked. With my eyes. I have two.'],['#work','her work!! emails, creators, websites, shoots. click a card, I dare you.'],['#process','Thirty hours of drawing in ten seconds. I can\'t even hold a pencil.'],['#now','what she does for brands. all of it. I\'m tired just reading it.'],['#services','Shopify pages, AI shoots, Klaviyo. She\'s good. I\'m biased. And green.'],['#about','Psychology degree. She knows why you buy things. She knows why I\'m sticky.'],['#contact','Email her. Do it. I\'ll wait. I\'m a slime, I have time.']];
-var MAD=[['hey.','excuse me?','ow. rude.','who keeps touching me'],['HEY. stop.','I\'m telling Fatima','I am NOT a stress ball','do that again and see what happens'],['I\'m literally a slime what do you WANT','I bite. (I don\'t have teeth) (I\'ll figure it out)','my therapist will hear about this','you\'re on thin ice. I\'m on a portfolio.'],['THAT\'S IT.','I\'m so mad I\'m turning red','*aggressive jiggling*','I have NEVER been so disrespected']];
-var FAINT=['oh no... the clicking... it\'s too much...','tell Fatima... she was a great designer...','*dramatically faints*','I see a light... it\'s a hover state...','goodbye cruel portfolio'];
+var LINES=[['.hero','Hi!! I\'m a slime. Fatima designs, draws, codes and directs. I mostly just wobble.'],['#films','That\'s me!! In all eight. I do my own stunts.'],['#results','These numbers are real. I checked. With my eyes. I have two.'],['#work','her work!! emails, creators, websites, shoots. click a card, I dare you.'],['#process','Thirty hours of drawing in ten seconds. I can\'t even hold a pencil.'],['#now','what she does for brands. all of it. I\'m tired just reading it.'],['#services','Shopify pages, AI shoots, Klaviyo. She\'s good. I\'m biased. And green.'],['#about','Psychology degree. She knows why you buy things. I buy nothing. I have no pockets.'],['#contact','Email her. Do it. I\'ll wait. I\'m a slime, I have time.']];
+var MAD=[['hey.','excuse me?','ow. rude.','who keeps poking me'],['HEY. stop.','I\'m telling Fatima','I am NOT a stress ball','this is going in my diary'],['I\'m a slime, not a doorbell','I\'d be a lot scarier with teeth','my therapist will hear about this','you\'re on thin ice. I\'m on a portfolio.'],['THAT\'S IT.','I\'m so mad I\'m turning red','*aggressive wobbling*','I have NEVER been so disrespected']];
+var FAINT=['oh no... the clicking... it\'s too much...','tell Fatima... she was a great designer...','*dramatically faints*','I see a light... it\'s a hover state...','so long, portfolio'];
 var REVIVE=['jk I\'m fine','I\'m back. did you miss me','that was a test. you failed.','resurrected. still mad.'];
-var BORED=['*hums elevator music*','I\'ve been staring at this portfolio all day. it\'s good.','is anyone gonna hire her or','you scroll, I jiggle. teamwork.','*does a little spin for no reason*','I\'m not sticky. you\'re sticky.','do you think I have a skeleton. be honest.','if I stand very still I\'m a gummy bear'];
+var BORED=['*hums elevator music*','I\'ve been staring at this portfolio all day. it\'s good.','is anyone gonna hire her or','you scroll, I wobble. teamwork.','*does a little spin for no reason*','I have no pockets. I think about that a lot.','do you think I have a skeleton. be honest.','if I stand very still I\'m a gummy bear'];
 var HOV={'Storytelling Email + Sign-Up Form':'she ditched fancy emails for plain-text stories. opens went UP. wild.','Gifted Creator Program':'she got creators to actually post. for matcha. witchcraft.','Animated Shopify Website':'she designed AND coded this website. show-off.','Interactive Landing Page':'a landing page that answers your doubts before you even have them','Family Lifestyle AI Shoot':'a whole family photoshoot. made with AI. nobody had to say cheese.','Alt Bar Thematic Shoot':'a goth bar shoot. moody. like me on a Monday.','Instagram Carousels':'swipe swipe swipe. big loud type. you WILL stop scrolling.','Matcha Recipe Book':'a recipe book made with real creators. I can\'t cook. no hands.','Recipe Book Sign-Up Form':'one easy question, then your email. sneaky smart.','HTML Email Build':'a hand-coded email. she typed every tag. with her fingers.','How It Works GIFs':'GIFs that explain the product faster than I can blink. I can\'t blink.','Wehshi Lab Stickers':'stickers!! I want to be a sticker when I grow up','Animevania Key Visual':'a neon anime city. I\'d live there. rent is probably crazy.','Online Pharmacy Campaign':'a medicine delivery ad. the doctor has a scooter. iconic.','Perch Banners':'banners for desk chairs. sit down for this one.','Skatepark Pakistan':'a skatepark poster. I can\'t skate. no legs. no board. no hope.'};
 
 if('IntersectionObserver' in window){var sio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var hit=LINES.filter(function(l){return e.target.matches(l[0])})[0];if(hit)react(hit[1],hit[0]);}})},{threshold:.35});
@@ -1677,7 +1693,7 @@ if(window.THREE&&THREE.GLTFLoader){
   var mv=null;function move(name,dur,fn,line){mv={t:0,d:dur,f:fn};if(line)quip(line);}
   function ease(p){return p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2}
   var MOVES={
-    sneeze:function(){move('sneeze',3.2,function(p){var o={};if(p<.64){var k=p/.64;o.sx=1+k*.25;o.sy=1+k*.35;o.rx=-k*.5;}else{var k=(p-.64)/.36,b=Math.exp(-k*5);o.rx=.9*b*Math.cos(k*14);o.dz=-.9*b;o.dy=.25*Math.sin(Math.min(1,k*3)*Math.PI);o.sx=1-.25*b;o.sy=1-.3*b;o.dx=Math.sin(k*60)*.08*b;}return o;},'ah... ahh...');follow(pick(['ACHOO!!','ACHOO!! sorry. allergic to good design.']));},
+    sneeze:function(){move('sneeze',3.2,function(p){var o={};if(p<.64){var k=p/.64;o.sx=1+k*.25;o.sy=1+k*.35;o.rx=-k*.5;}else{var k=(p-.64)/.36,b=Math.exp(-k*5);o.rx=.9*b*Math.cos(k*14);o.dz=-.9*b;o.dy=.25*Math.sin(Math.min(1,k*3)*Math.PI);o.sx=1-.25*b;o.sy=1-.3*b;o.dx=Math.sin(k*60)*.08*b;}return o;},'sneeze incoming...');follow(pick(['ACHOO!!','ACHOO!! sorry. allergic to good design.']));},
     wiggle:function(){move('wiggle',2.4,function(p){var s=Math.sin(p*Math.PI*8),e=Math.sin(p*Math.PI);return {dx:s*.35*e,rz:-s*.35*e,ry:s*.5*e,dy:Math.abs(s)*.15*e}},pick(['*wiggle wiggle*','I call this one "the jelly"','dance break!!']));},
     melt:function(){move('melt',2.6,function(p){var k=p<.4?ease(p/.4):p<.7?1:1-ease((p-.7)/.3);return {sy:1-k*.65,sx:1+k*.45,dy:-k*.15}},'I\'m meltiiiiing');setTimeout(function(){hop(7)},2500);follow('jk. solid again.',2500);},
     backflip:function(){hop(8.5);move('flip',1.1,function(p){return {rx:-ease(p)*Math.PI*2}},'watch this');follow(pick(['nailed it','10/10','did you see that??']),1100);},
@@ -1690,13 +1706,13 @@ if(window.THREE&&THREE.GLTFLoader){
   var TRICKS=[MOVES.sneeze,MOVES.sneeze,MOVES.wiggle,MOVES.melt,MOVES.backflip,MOVES.moonwalk,MOVES.hiccup,MOVES.peek,MOVES.headbang,MOVES.tornado,function(){doFaint(pick(['*faints for no reason*','I\'m just gonna lie down for a sec','the vibes are too strong... *faints*']));},function(){doFaint();}];
   onShow=function(){if(!reduce)act(function(){hop(5);if(acts.attack)play('attack',true);});};
   /* click him a bunch and he gets the zoomies. third time, he texts Fatima for you */
-  var clicks=[],zooming=false,zoomCount=0,WA='https://wa.me/923034440244?text='+encodeURIComponent('Hi Fatima! We are unhealthily obsessed with your slime friend, so we\'re gonna give you a job. (the portfolio is pretty good too I guess)');
+  var clicks=[],zooming=false,zoomCount=0,WA='https://wa.me/923034440244?text='+encodeURIComponent('Hi Fatima! We are big fans of your slime friend, so we\'re gonna give you a job. (the portfolio is pretty good too I guess)');
   function zoomies(win){zooming=true;zoomCount++;faint=0;anger=4;angerT=performance.now();pipBox.classList.add('zoom');
-    var lines=zoomCount>=3?['THAT\'S IT. I\'M TEXTING HER.','*typing furiously*','sent. you\'re welcome.']:['AAAAAAAA','ZOOMIES','you did this','I CAN\'T STOP','wheeeeeeeee'];
+    var lines=zoomCount>=3?['THAT\'S IT. I\'M TEXTING HER.','*typing furiously*','sent. you\'re welcome.']:['AAAAAAAA','ZOOMIES','you did this','NO BRAKES','wheeeeeeeee'];
     var n=0,hops=9;quip(lines[0]);
     (function step(){if(n>=hops){pipBox.style.transform='';spinT=0;setTimeout(function(){pipBox.classList.remove('zoom');zooming=false;anger=2;
         if(zoomCount>=3){zoomCount=0;if(win&&!win.closed){try{win.location.href=WA;}catch(e){win.close();window.open(WA,'_blank');}follow(lines[2]);}else quip('ok fine. tap here','ok fine. <a href="'+WA+'" target="_blank" rel="noopener" style="color:inherit;font-weight:700">tap here and I\'ll text her for you</a>');}
-        else follow(pick(['*pants heavily*','I need a nap','do NOT do that again','ok I\'m fine. I\'m fine.']));},280);return;}
+        else follow(pick(['*catches breath*','I need a nap','do NOT do that again','ok I\'m fine. I\'m fine.']));},280);return;}
       var b=pipBox.getBoundingClientRect(),x=Math.random()*(innerWidth-b.width-30),y=-Math.random()*(innerHeight-b.height-30);
       pipBox.style.transform='translate('+x.toFixed(0)+'px,'+y.toFixed(0)+'px) rotate('+((Math.random()-.5)*50).toFixed(0)+'deg)';
       spinT+=Math.PI;sqv+=14;if(n===4)follow(lines[1]);n++;setTimeout(step,270);})();}
@@ -1707,9 +1723,9 @@ if(window.THREE&&THREE.GLTFLoader){
     if(anger>=4){doFaint(pick(FAINT));return;}
     quip(pick(MAD[anger-1]));shake=Math.max(shake,.5+anger*.3);
     act(function(){if(anger>=3){pick([MOVES.tornado,function(){hop(6)},MOVES.headbang])();}else{pick([function(){sqv+=12},MOVES.wiggle,MOVES.sneeze])();}});};
-  cv.addEventListener('pointerenter',function(){hoverOn=true;if(!faint){react(pick(['hi hello hi','don\'t you dare click me','I see you','personal space please','careful. I\'m moist.']),'slime',function(){return hoverOn});}});
+  cv.addEventListener('pointerenter',function(){hoverOn=true;if(!faint){react(pick(['hi hello hi','don\'t you dare click me','oh, hello','oh! a visitor','careful. I wobble.']),'slime',function(){return hoverOn});}});
   cv.addEventListener('pointerleave',function(){hoverOn=false;});
-  addEventListener('scroll',function(){var y=scrollY;scrollV=Math.min(60,Math.abs(y-lastScroll));lastScroll=y;lastAct=performance.now();if(reduce||!acts.walk||faint)return;if(cur===acts.idle)play('walk');clearTimeout(window.__st);window.__st=setTimeout(function(){if(cur===acts.walk)play('idle')},220);if(!touchy&&scrollV>45&&resting()&&Math.random()<.06)react(pick(['wheeeee','slow down I\'m getting dizzy','AAAAA','too fast!! I\'m a liquid!!']));},{passive:true});
+  addEventListener('scroll',function(){var y=scrollY;scrollV=Math.min(60,Math.abs(y-lastScroll));lastScroll=y;lastAct=performance.now();if(reduce||!acts.walk||faint)return;if(cur===acts.idle)play('walk');clearTimeout(window.__st);window.__st=setTimeout(function(){if(cur===acts.walk)play('idle')},220);if(!touchy&&scrollV>45&&resting()&&Math.random()<.06)react(pick(['wheeeee','slow down I\'m getting dizzy','AAAAA','too fast!! I get seasick!!']));},{passive:true});
   addEventListener('pointermove',function(e){if(Math.abs(e.clientX-cx)+Math.abs(e.clientY-cy)>40)lastAct=performance.now();cx=e.clientX;cy=e.clientY;mx=e.clientX/innerWidth*2-1;my=e.clientY/innerHeight*2-1});
   /* while people are interacting he just reacts; once they pause, he does one bit at a time with a breather between */
   setInterval(function(){if(reduce||document.hidden||faint||hushed()||!resting(4000)||performance.now()-lastAct<3000)return;
@@ -1718,14 +1734,14 @@ if(window.THREE&&THREE.GLTFLoader){
   var hovEl=null,hovTimer=null;
   function explain(el){
     var card=el.closest('.work-card,.service-card');if(card){var h=card.querySelector('h3'),k=h&&h.textContent.trim();if(card.classList.contains('service-card'))return k+'? click it. see the prices. no hidden fees, unlike my emotional baggage.';return HOV[k]||(k+'. click it. it opens right here. magic.');}
-    var kp=el.closest('.kpi');if(kp){var n=(kp.querySelector('.num')||kp).textContent.trim();return n+'. a real number from a real dashboard. I\'m so proud I could jiggle.';}
+    var kp=el.closest('.kpi');if(kp){var n=(kp.querySelector('.num')||kp).textContent.trim();return n+'. a real number from a real dashboard. I\'m so proud I could wobble.';}
     if(el.closest('#fxVid,.fx-process'))return 'thirty hours of drawing squished into ten seconds. I can\'t even hold a pencil.';
     if(el.closest('#now .frame'))return 'stuff she does for brands. yes, one person. I checked.';
     if(el.closest('#about img'))return 'that\'s Fatima!! the human. the legend. my creator. (she didn\'t make me)';
     var a=el.closest('a');if(a){var t=a.textContent.trim().replace(/\s+/g,' ').slice(0,40);if(/^mailto:|mail\.google/.test(a.getAttribute('href')||''))return 'her email!! click it. tell her the slime sent you.';if(/linkedin/i.test(a.href))return 'LinkedIn. very professional. I\'m not allowed on there.';if(/behance/i.test(a.href))return 'Behance. more of her stuff. I\'m not on it. yet.';if(/wa\.me|whatsapp/i.test(a.href))return 'WhatsApp her. she replies fast. faster than me.';if(t)return '"'+t+'". it\'s a link. it goes places. unlike me.';}
     if(el.closest('button'))return 'a button. it does button things. press it.';
     var im=el.closest('img');if(im&&im.alt)return im.alt.split(',')[0].toLowerCase()+'. she made that. I made nothing.';
-    var h=el.closest('h1,h2');if(h)return 'a very big title. I\'m reading it with my whole body.';
+    var h=el.closest('h1,h2');if(h)return 'a very big title. I\'m still on the first letter.';
     return null;}
   document.addEventListener('mouseover',function(e){if(faint||muted)return;var el=e.target;if(el===cv||el.closest('.fx-pip'))return;var c=el.closest('.work-card,.service-card,.kpi,a,button,img,video,.frame,h1,h2');if(c===hovEl)return;hovEl=c;clearTimeout(hovTimer);if(!c)return;hovTimer=setTimeout(function(){var t=explain(c);if(t){lastAct=performance.now();var sec=c.closest('section');react(t,sec&&(sec.id?'#'+sec.id:'.hero'),function(){return hovEl===c});}},450);});
   function size(){var w=cv.clientWidth,h=cv.clientHeight;R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();}
