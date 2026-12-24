@@ -739,7 +739,7 @@
     <a href="#now">Poda</a>
     <a href="#services">Services</a>
     <a href="#about">About</a>
-    <a class="pill-btn" href="#contact">Get in touch <span class="ring">&darr;</span></a>
+    <a class="pill-btn" href="mailto:fatimamuhammadshafik@gmail.com?subject=Project%20enquiry" data-mail>Get in touch <span class="ring">&nearr;</span></a>
   </nav>
 </header>
 
@@ -769,7 +769,7 @@
       <p class="hero-sub">Creative Lead. I led email, Shopify, creators and AI art direction for <a href="https://drinkpoda.com" target="_blank" rel="noopener">Poda</a>.</p>
       <p class="hero-quote">I make products look like they have a personality problem, in a good way.</p>
       <div class="hero-cta">
-        <a class="pill-btn" href="mailto:fatimamuhammadshafik@gmail.com?subject=Project%20enquiry">Email me <span class="ring">&nearr;</span></a>
+        <a class="pill-btn" href="mailto:fatimamuhammadshafik@gmail.com?subject=Project%20enquiry" data-mail>Get in touch <span class="ring">&nearr;</span></a>
         <a class="hero-more" href="#results">See the results</a>
       </div>
     </div>
@@ -1046,7 +1046,7 @@
       <span class="play-hint">&#9654; Tap the title to play</span>
       <h2 id="foot-play-trigger" role="button" tabindex="0" aria-label="Play background video">Let's make<br>something.</h2>
       <a class="mail" href="mailto:fatimamuhammadshafik@gmail.com">fatimamuhammadshafik@gmail.com</a>
-      <div style="margin-top:1.6rem;"><a class="pill-btn" style="padding:0.65em 0.65em 0.65em 1.3em; font-size:0.75rem;" href="mailto:fatimamuhammadshafik@gmail.com?subject=Project%20enquiry">Email me <span class="ring">&nearr;</span></a></div>
+      <div style="margin-top:1.6rem;"><a class="pill-btn" style="padding:0.65em 0.65em 0.65em 1.3em; font-size:0.75rem;" href="mailto:fatimamuhammadshafik@gmail.com?subject=Project%20enquiry" data-mail>Get in touch <span class="ring">&nearr;</span></a></div>
       <div class="foot-links">
         <a href="mailto:fatimamuhammadshafik@gmail.com">Email</a>
         <a href="https://www.linkedin.com/in/fatiimamuhammad/" target="_blank" rel="noopener">LinkedIn</a>
@@ -1140,6 +1140,12 @@
       }
       paint();
     })();
+
+    /* Get in touch: Gmail in the browser on computers, the mail app on phones */
+    if (fine) document.querySelectorAll('[data-mail]').forEach(function(a){
+      a.href = 'https://mail.google.com/mail/?view=cm&fs=1&to=fatimamuhammadshafik@gmail.com&su=Project%20enquiry';
+      a.target = '_blank'; a.rel = 'noopener';
+    });
 
     /* footer background video */
     var footerEl = document.querySelector('footer#contact');
@@ -1717,7 +1723,7 @@ if(window.THREE&&THREE.GLTFLoader){
     if(el.closest('#fxVid,.fx-process'))return 'thirty hours of drawing squished into ten seconds. I can\'t even hold a pencil.';
     if(el.closest('#now .frame'))return 'stuff she did at Poda. yes, one person. I checked.';
     if(el.closest('#about img'))return 'that\'s Fatima!! the human. the legend. my creator. (she didn\'t make me)';
-    var a=el.closest('a');if(a){var t=a.textContent.trim().replace(/\s+/g,' ').slice(0,40);if(/^mailto:/.test(a.getAttribute('href')||''))return 'her email!! click it. tell her the slime sent you.';if(/linkedin/i.test(a.href))return 'LinkedIn. very professional. I\'m not allowed on there.';if(/behance/i.test(a.href))return 'Behance. more of her stuff. I\'m not on it. yet.';if(/wa\.me|whatsapp/i.test(a.href))return 'WhatsApp her. she replies fast. faster than me.';if(t)return '"'+t+'". it\'s a link. it goes places. unlike me.';}
+    var a=el.closest('a');if(a){var t=a.textContent.trim().replace(/\s+/g,' ').slice(0,40);if(/^mailto:|mail\.google/.test(a.getAttribute('href')||''))return 'her email!! click it. tell her the slime sent you.';if(/linkedin/i.test(a.href))return 'LinkedIn. very professional. I\'m not allowed on there.';if(/behance/i.test(a.href))return 'Behance. more of her stuff. I\'m not on it. yet.';if(/wa\.me|whatsapp/i.test(a.href))return 'WhatsApp her. she replies fast. faster than me.';if(t)return '"'+t+'". it\'s a link. it goes places. unlike me.';}
     if(el.closest('button'))return 'a button. it does button things. press it.';
     var im=el.closest('img');if(im&&im.alt)return im.alt.split(',')[0].toLowerCase()+'. she made that. I made nothing.';
     var h=el.closest('h1,h2');if(h)return 'a very big title. I\'m reading it with my whole body.';
