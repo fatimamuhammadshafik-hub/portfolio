@@ -469,30 +469,23 @@
   /* ---------- NOW / PODA CONTACT SHEET ---------- */
   .now-intro{font-size:1.05rem; color:var(--ink-soft); max-width:62ch; margin-bottom:3rem;}
   .now-intro strong{color:var(--ink); font-weight:400; font-style:italic;}
-  .sheet-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:1px; background:var(--line); border:1px solid var(--line);}
+  .sheet-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--line); border:1px solid var(--line);}
   .frame{
-    background:var(--surface); padding:1.6rem 1.5rem 1.8rem; position:relative;
+    background:var(--surface); padding:1.1rem 1.15rem 1.2rem; position:relative;
     transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));
     transition:background .3s, transform .12s linear;
   }
-  .sprockets{display:flex; gap:0.5rem; margin-bottom:1.1rem;}
-  .sprockets span{width:6px; height:6px; border-radius:50%; background:var(--line); border:1px solid var(--ink-soft);}
-  .frame-num{font-family:var(--font-mono); font-size:0.75rem; color:var(--matcha); margin-bottom:0.5rem;}
-  .frame h3{font-family:var(--font-cond); text-transform:uppercase; letter-spacing:0.02em; font-size:1.15rem; margin-bottom:0.7rem; line-height:1.15;}
-  .frame p{font-size:0.92rem; color:var(--ink-soft); line-height:1.55;}
+  .frame h3{font-family:var(--font-cond); text-transform:uppercase; letter-spacing:0.02em; font-size:1rem; margin-bottom:0.35rem; line-height:1.15;}
+  .frame p{font-size:0.88rem; color:var(--ink-soft); line-height:1.45; margin:0;}
+  .frame .handle{white-space:nowrap;}
+  #now{padding:clamp(2.4rem,5vw,3.6rem) 0;}
+  #now .section-head{margin-bottom:1.6rem;}
+  #now .section-head h2{font-size:clamp(1.5rem,3vw,2.1rem); margin-top:0.3em;}
+  @media (max-width:1000px){ .sheet-grid{grid-template-columns:repeat(2,1fr);} }
   .frame:hover{background:var(--surface-2);}
   .frame::after{content:""; position:absolute; left:0; right:0; bottom:0; height:2px; background:var(--matcha); transform:scaleX(0); transform-origin:left; transition:transform .4s ease;}
   .frame:hover::after{transform:scaleX(1);}
 
-  /* ---------- side note (also directing) ---------- */
-  .side-note{
-    background:var(--surface); border:1px solid var(--line); border-left:2px solid var(--flash);
-    padding:1.7rem 1.9rem; display:flex; flex-wrap:wrap; gap:1.2rem 2.5rem; align-items:center;
-    justify-content:space-between; margin-top:3rem;
-  }
-  .side-note-text{max-width:48ch; font-size:0.95rem; color:var(--ink-soft); line-height:1.55;}
-  .side-note-text .label{display:block; font-family:var(--font-mono); font-size:0.75rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--flash); margin-bottom:0.5rem;}
-  .side-note-text b{color:var(--ink); font-weight:400; font-family:var(--font-cond); text-transform:uppercase; letter-spacing:0.02em; font-size:1.05rem;}
   /* ---------- ABOUT ---------- */
   #about .about-grid{display:grid; grid-template-columns:minmax(200px,300px) 1fr; gap:clamp(2.5rem,6vw,4.5rem); align-items:start;}
   @media (max-width:800px){ #about .about-grid{grid-template-columns:1fr;} #about .about-portrait-col{max-width:220px;} }
@@ -592,7 +585,7 @@
     .section-head h2{font-size:2.05rem; line-height:0.94; overflow-wrap:anywhere;}
     .section-head p, .now-intro{max-width:100%; font-size:0.98rem;}
     .work-grid{grid-template-columns:1fr; gap:1rem;}
-    .work-card, .service-card, .frame, .side-note{width:100%; min-width:0;}
+    .work-card, .service-card, .frame{width:100%; min-width:0;}
     .work-card{transform:none !important;}
     .work-meta{padding:0.95rem 1rem 1.1rem;}
     .work-card h3{font-size:1rem;}
@@ -607,8 +600,7 @@
     .service-card{min-height:154px; padding:1.25rem;}
     .service-card h3{font-size:1rem; overflow-wrap:anywhere;}
     .sheet-grid{grid-template-columns:1fr; border-left:0; border-right:0;}
-    .frame{padding:1.25rem 1.1rem; transform:none !important;}
-    .side-note{display:block; padding:1.25rem; margin-top:2rem;}
+    .frame{padding:0.8rem 0.9rem; transform:none !important;}
     #about .about-grid{gap:1.8rem;}
     #about .about-portrait-col{max-width:180px; margin:0 auto;}
     .about-bio{font-size:1.08rem;}
@@ -692,6 +684,13 @@
     .films-how{max-width:none;}
     .film-player{justify-self:center;}
   }
+
+  /* ---------- TESTIMONIAL ---------- */
+  .quote{margin:3rem auto 0; max-width:46rem; text-align:center;}
+  .quote blockquote{margin:0;}
+  .quote p{margin:0; font-style:italic; font-size:clamp(1.25rem,2.6vw,1.75rem); line-height:1.4; text-wrap:balance;}
+  .quote p.more{margin-top:1rem; font-size:clamp(1rem,1.8vw,1.1rem); color:var(--ink-soft);}
+  .quote figcaption{margin-top:1.3rem; font-family:var(--font-mono); font-size:0.78rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--matcha);}
 
   /* ---------- RESULTS ---------- */
   #results{border-bottom:1px solid var(--line);}
@@ -837,6 +836,13 @@
       </div>
       <p class="src reveal">Sources: Klaviyo dashboard, sign-up forms and campaign reports (Oct 19, 2026); Poda Creator Collab Database. Creator rate = full deliverables &divide; resolved collabs, pending excluded. Email: 17-send subscriber series, emails 1&ndash;11 vs 12&ndash;17. Pop-up average: Omnisend, 1.24 billion displays, 2025.</p>
       <div class="work-cta-row reveal" style="margin-top:1.6rem"><a class="behance-link" href="https://www.behance.net/gallery/257314471/Creative-Lead-Poda-Marketing-Execution-Results" target="_blank" rel="noopener">Full results case study <span class="ring">&nearr;</span></a></div>
+      <figure class="quote reveal">
+        <blockquote>
+          <p>&ldquo;she communicated clearly, asked good questions when a brief was unclear, and was comfortable juggling several projects at once in a fast-moving startup.&rdquo;</p>
+          <p class="more">&ldquo;&hellip;showed up prepared, and kept our shared task tracker up to date so i always knew where things stood.&rdquo;</p>
+        </blockquote>
+        <figcaption>Mujtaba Waseem, founder of Poda</figcaption>
+      </figure>
     </div>
   </section>
 
@@ -948,61 +954,20 @@
       <div class="section-head">
         <div class="reveal reveal-text" style="--i:0">
           <span class="eyebrow">Creative Lead &middot; Poda</span>
-          <h2>What I&nbsp;did<br>at Poda.</h2>
+          <h2>What I&nbsp;did at Poda.</h2>
         </div>
-        <p class="now-intro reveal reveal-text" style="--i:1; margin:0;">It was never a single-lane design role. <strong>Email, sign-up, creators, social, site and visuals</strong>, one voice, built to convert across every channel a customer meets Poda in.</p>
+        <p class="now-intro reveal reveal-text" style="--i:1; margin:0;">Never a single-lane design role: one voice across every channel.</p>
       </div>
 
       <div class="sheet-grid reveal-stagger">
-        <article class="frame reveal" style="--i:0">
-          <div class="sprockets"><span></span><span></span><span></span><span></span></div>
-          <div class="frame-num">N&deg;01: CRM &amp; Email</div>
-          <h3>Klaviyo, end to end</h3>
-          <p>Sign-up form, welcome, post-purchase, abandoned-cart and campaign sends: strategy, copy, HTML build and the performance read. Moved campaigns to plain-text storytelling emails, +29% opens per send.</p>
-        </article>
-        <article class="frame reveal" style="--i:1">
-          <div class="sprockets"><span></span><span></span><span></span><span></span></div>
-          <div class="frame-num">N&deg;02: Sign-up &amp; CRO</div>
-          <h3>Designed against real objections</h3>
-          <p>Sign-up form that hit 6.4% in its best 30 days, and pages rebuilt around what actually stops a sale (price, prep time, bitterness, clumping, coffee dependence), with data deciding what shipped.</p>
-        </article>
-        <article class="frame reveal" style="--i:2">
-          <div class="sprockets"><span></span><span></span><span></span><span></span></div>
-          <div class="frame-num">N&deg;03: Creator Partnerships</div>
-          <h3>Gifted first, then paid</h3>
-          <p>Sourced creators, studied every feed, wrote a custom brief per creator and followed up personally with texts, videos and voice notes. 26% &rarr; 83% delivery on gifted product, and the top 4 moved to paid weekly deals.</p>
-        </article>
-        <article class="frame reveal" style="--i:3">
-          <div class="sprockets"><span></span><span></span><span></span><span></span></div>
-          <div class="frame-num">N&deg;04: AI Art Direction</div>
-          <h3>Thematic AI shoots</h3>
-          <p>Alt bar and family lifestyle shoots directed end to end with AI: casting, wardrobe, set, light and product placement, so the tube looks like it belongs in real life.</p>
-        </article>
-        <article class="frame reveal" style="--i:4">
-          <div class="sprockets"><span></span><span></span><span></span><span></span></div>
-          <div class="frame-num">N&deg;05: Social &amp; Video</div>
-          <h3>Carousels that tell a story</h3>
-          <p>Storytelling Instagram carousels with big, scroll-stopping type, plus short-form video edits for Reels, built to hold attention past the first slide.</p>
-        </article>
-        <article class="frame reveal" style="--i:5">
-          <div class="sprockets"><span></span><span></span><span></span><span></span></div>
-          <div class="frame-num">N&deg;06: Shopify &amp; Ecommerce</div>
-          <h3>Designed, built, shipped</h3>
-          <p>Homepage and landing pages built directly in Liquid, HTML, CSS and JS, keeping the matcha-smear animation alive without wrecking mobile load times.</p>
-        </article>
-        <article class="frame reveal" style="--i:6">
-          <div class="sprockets"><span></span><span></span><span></span><span></span></div>
-          <div class="frame-num">N&deg;07: Brand &amp; Copy</div>
-          <h3>An editorial, not a wellness brand</h3>
-          <p>Defined Poda's candid, flash-heavy, slightly chaotic look and rewrote site, email and captions until nothing sounded corporate or AI-flavored.</p>
-        </article>
-      </div>
-
-      <div class="side-note reveal">
-        <div class="side-note-text">
-          <span class="label">Also directed &middot; @linda.and.gary</span>
-          <b>Linda &amp; Gary</b>: a deadpan comic series for Poda. One actor, two fish masks (pink Linda, green Gary) and 35 skits across four sets: husband and wife, the doctor, the job interview and the meeting. Every joke has to land in two seconds with the sound off.
-        </div>
+        <article class="frame reveal" style="--i:0"><h3>Email</h3><p>Klaviyo flows and campaigns: strategy, copy, build and the read afterwards.</p></article>
+        <article class="frame reveal" style="--i:1"><h3>Sign-up &amp; CRO</h3><p>A form that hit 6.4% in its best 30 days, and pages built around real objections.</p></article>
+        <article class="frame reveal" style="--i:2"><h3>Creators</h3><p>Custom briefs and personal follow-ups. 26% &rarr; 83% delivery on gifted product.</p></article>
+        <article class="frame reveal" style="--i:3"><h3>AI art direction</h3><p>Alt bar and family shoots: casting, wardrobe, set, light and product placement.</p></article>
+        <article class="frame reveal" style="--i:4"><h3>Social &amp; video</h3><p>Storytelling carousels with big, scroll-stopping type, plus short edits for Reels.</p></article>
+        <article class="frame reveal" style="--i:5"><h3>Shopify</h3><p>Homepage and landing pages, coded in Liquid, HTML, CSS and JS.</p></article>
+        <article class="frame reveal" style="--i:6"><h3>Brand &amp; copy</h3><p>A candid, flash-heavy look, and words that never sounded corporate.</p></article>
+        <article class="frame reveal" style="--i:7"><h3>Linda &amp; Gary</h3><p>A deadpan comic series: one actor, two fish masks, 35 skits. <span class="handle">@linda.and.gary</span></p></article>
       </div>
     </div>
   </section>
@@ -1267,7 +1232,7 @@
       cursor.style.transform = 'translate(' + cx + 'px,' + cy + 'px) translate(-50%,-50%)';
       requestAnimationFrame(loop);
     })();
-    document.querySelectorAll('a, button, .work-card, .frame, .service-card, .side-note').forEach(function(el){
+    document.querySelectorAll('a, button, .work-card, .frame, .service-card').forEach(function(el){
       el.addEventListener('mouseenter', function(){ cursor.classList.add('big'); });
       el.addEventListener('mouseleave', function(){ cursor.classList.remove('big'); });
     });
