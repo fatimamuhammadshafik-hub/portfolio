@@ -93,7 +93,7 @@
      "url": "https://www.behance.net/fatimamuhammad28/services/866603/Custom-Shopify-Landing-Page-Design-Development",
      "priceSpecification": {
       "@type": "PriceSpecification",
-      "minPrice": 750,
+      "minPrice": 450,
       "priceCurrency": "USD"
      },
      "itemOffered": {
@@ -109,7 +109,7 @@
      "url": "https://www.behance.net/fatimamuhammad28/services/866601/AI-Product-Shoots-for-CPG-Brands",
      "priceSpecification": {
       "@type": "PriceSpecification",
-      "minPrice": 300,
+      "minPrice": 175,
       "priceCurrency": "USD"
      },
      "itemOffered": {
@@ -125,7 +125,7 @@
      "url": "https://www.behance.net/fatimamuhammad28/services/866599/Email-Campaign-Design-for-Ecommerce-Brands",
      "priceSpecification": {
       "@type": "PriceSpecification",
-      "minPrice": 250,
+      "minPrice": 150,
       "priceCurrency": "USD"
      },
      "itemOffered": {
@@ -206,7 +206,7 @@
   .wrap{max-width:1180px; margin:0 auto; padding:0 clamp(1.25rem,4vw,3rem);}
   h1,h2,h3{text-wrap:balance; margin:0;}
   .eyebrow{
-    font-family:var(--font-mono); font-size:0.72rem; letter-spacing:0.18em;
+    font-family:var(--font-mono); font-size:0.75rem; letter-spacing:0.18em;
     text-transform:uppercase; color:var(--matcha); display:flex; align-items:center; gap:0.6em;
   }
   .eyebrow::before{content:""; width:1.6em; height:1px; background:var(--matcha);}
@@ -271,7 +271,7 @@
     text-decoration:none; display:flex; align-items:baseline; gap:0.4rem;
   }
   .logo em{font-family:var(--font-serif); font-style:italic; font-weight:400; color:var(--matcha); font-size:0.85rem;}
-  nav.links{display:flex; align-items:center; gap:clamp(0.9rem,2vw,1.6rem); font-family:var(--font-mono); font-size:0.72rem; letter-spacing:0.1em; text-transform:uppercase;}
+  nav.links{display:flex; align-items:center; gap:clamp(0.9rem,2vw,1.6rem); font-family:var(--font-mono); font-size:0.75rem; letter-spacing:0.1em; text-transform:uppercase;}
   nav.links a:not(.pill-btn){
     position:relative; text-decoration:none; color:var(--ink-soft); padding:0.4em 0.1em; transition:color .25s;
   }
@@ -284,7 +284,7 @@
   .pill-btn{
     display:inline-flex; align-items:center; gap:0.5rem; text-decoration:none;
     background:var(--ink); color:var(--bg); border-radius:999px; padding:0.5em 0.5em 0.5em 1em;
-    font-family:var(--font-mono); font-size:0.72rem; letter-spacing:0.08em; text-transform:uppercase;
+    font-family:var(--font-mono); font-size:0.75rem; letter-spacing:0.08em; text-transform:uppercase;
     border-bottom:none !important; transition:background .3s, transform .3s;
   }
   .pill-btn:hover{background:var(--matcha); transform:translateY(-1px); color:var(--bg);}
@@ -388,11 +388,17 @@
     font-family:var(--font-serif); font-style:italic; color:var(--ink-soft);
     font-size:clamp(1.05rem,2vw,1.3rem); max-width:38ch; margin-top:1.4rem; line-height:1.5;
   }
+  .hero-role{text-wrap:balance;}
+  .hero-sub{font-family:var(--font-serif); color:var(--ink); font-size:clamp(1rem,1.8vw,1.15rem); margin:0.6rem 0 0; max-width:44ch;}
+  .hero-cta{display:flex; flex-wrap:wrap; align-items:center; gap:0.8rem 1.6rem; margin-top:1.8rem;}
+  .hero-cta .pill-btn{min-height:44px;}
+  .hero-more{font-family:var(--font-mono); font-size:0.75rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--ink); text-underline-offset:0.4em; padding:0.9em 0;}
+  .hero-more:hover{color:var(--matcha);}
   .hero-quote::before{content:"\201C";} .hero-quote::after{content:"\201D";}
 
   .scroll-cue{
     position:absolute; bottom:1.6rem; left:clamp(1.25rem,4vw,3rem);
-    font-family:var(--font-mono); font-size:0.68rem; letter-spacing:0.15em; text-transform:uppercase;
+    font-family:var(--font-mono); font-size:0.75rem; letter-spacing:0.15em; text-transform:uppercase;
     color:var(--ink-soft); display:flex; align-items:center; gap:0.6rem;
   }
   .scroll-cue .bar{width:1px; height:2.2rem; background:var(--ink-soft); position:relative; overflow:hidden;}
@@ -428,14 +434,14 @@
   }
   .work-card:hover .arrow{opacity:1; transform:translate(0,0);}
   .work-meta{padding:1rem 1.15rem 1.25rem;}
-  .work-tag{font-family:var(--font-mono); font-size:0.65rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--matcha-soft);}
+  .work-tag{font-family:var(--font-mono); font-size:0.75rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--matcha-soft);}
   .work-card h3{font-family:var(--font-cond); text-transform:uppercase; font-size:1.05rem; margin-top:0.45rem; line-height:1.22;}
   .work-cta-row{display:flex; justify-content:center; margin-top:2.8rem;}
   .work-group-head{display:flex; align-items:baseline; gap:0.9rem; margin:3.5rem 0 1.5rem;}
   .work-group-head:first-of-type{margin-top:0;}
   .work-group-head h3{font-family:var(--font-cond); text-transform:uppercase; letter-spacing:0.03em; font-size:clamp(1.2rem,2.6vw,1.6rem); color:var(--ink);}
   .work-group-head .rule{flex:1; height:1px; background:var(--line);}
-  .work-group-head span.count{font-family:var(--font-mono); font-size:0.72rem; color:var(--ink-soft);}
+  .work-group-head span.count{font-family:var(--font-mono); font-size:0.75rem; color:var(--ink-soft);}
 
   /* ---------- SERVICES ---------- */
   #services{background:var(--surface); border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
@@ -449,7 +455,7 @@
   .service-card h3{font-family:var(--font-cond); text-transform:uppercase; font-size:1.2rem; line-height:1.25; letter-spacing:0.01em;}
   .service-row{display:flex; align-items:center; justify-content:space-between; font-family:var(--font-mono);}
   .service-price{font-size:1rem; color:var(--matcha);}
-  .service-price small{font-size:0.65rem; color:var(--ink-soft); text-transform:uppercase; letter-spacing:0.08em; display:block; margin-bottom:0.3em;}
+  .service-price small{font-size:0.75rem; color:var(--ink-soft); text-transform:uppercase; letter-spacing:0.08em; display:block; margin-bottom:0.3em;}
   .service-arrow{width:2rem; height:2rem; border-radius:50%; border:1px solid var(--line); display:flex; align-items:center; justify-content:center; font-size:0.9rem; transition:background .3s, border-color .3s, color .3s;}
   .service-card:hover .service-arrow{background:var(--matcha); border-color:var(--matcha); color:var(--bg);}
   .behance-link{
@@ -476,21 +482,21 @@
   }
   .sprockets{display:flex; gap:0.5rem; margin-bottom:1.1rem;}
   .sprockets span{width:6px; height:6px; border-radius:50%; background:var(--line); border:1px solid var(--ink-soft);}
-  .frame-num{font-family:var(--font-mono); font-size:0.72rem; color:var(--matcha); margin-bottom:0.5rem;}
+  .frame-num{font-family:var(--font-mono); font-size:0.75rem; color:var(--matcha); margin-bottom:0.5rem;}
   .frame h3{font-family:var(--font-cond); text-transform:uppercase; letter-spacing:0.02em; font-size:1.15rem; margin-bottom:0.7rem; line-height:1.15;}
   .frame p{font-size:0.92rem; color:var(--ink-soft); line-height:1.55;}
   .frame:hover{background:var(--surface-2);}
   .frame::after{content:""; position:absolute; left:0; right:0; bottom:0; height:2px; background:var(--matcha); transform:scaleX(0); transform-origin:left; transition:transform .4s ease;}
   .frame:hover::after{transform:scaleX(1);}
 
-  /* ---------- side note (matcha people, demoted) ---------- */
+  /* ---------- side note (also directing) ---------- */
   .side-note{
     background:var(--surface); border:1px solid var(--line); border-left:2px solid var(--flash);
     padding:1.7rem 1.9rem; display:flex; flex-wrap:wrap; gap:1.2rem 2.5rem; align-items:center;
     justify-content:space-between; margin-top:3rem;
   }
   .side-note-text{max-width:48ch; font-size:0.95rem; color:var(--ink-soft); line-height:1.55;}
-  .side-note-text .label{display:block; font-family:var(--font-mono); font-size:0.68rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--flash); margin-bottom:0.5rem;}
+  .side-note-text .label{display:block; font-family:var(--font-mono); font-size:0.75rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--flash); margin-bottom:0.5rem;}
   .side-note-text b{color:var(--ink); font-weight:400; font-family:var(--font-cond); text-transform:uppercase; letter-spacing:0.02em; font-size:1.05rem;}
   /* ---------- ABOUT ---------- */
   #about .about-grid{display:grid; grid-template-columns:minmax(200px,300px) 1fr; gap:clamp(2.5rem,6vw,4.5rem); align-items:start;}
@@ -500,11 +506,11 @@
   .about-portrait{width:100%; aspect-ratio:1/1; overflow:hidden; border:1px solid var(--line);}
   .about-portrait img{width:100%; height:100%; object-fit:cover; display:block; filter:grayscale(0.1) contrast(1.02);}
   .about-text-col dl{display:grid; grid-template-columns:auto 1fr; gap:0.6rem 1.2rem; font-size:0.92rem; margin:2.2rem 0 2rem;}
-  .about-text-col dt{font-family:var(--font-mono); font-size:0.7rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--ink-soft); align-self:start; padding-top:0.15em;}
+  .about-text-col dt{font-family:var(--font-mono); font-size:0.75rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--ink-soft); align-self:start; padding-top:0.15em;}
   .about-text-col dd{margin:0; color:var(--ink);}
   .tagcloud{display:flex; flex-wrap:wrap; gap:0.5rem;}
   .tagcloud span{
-    font-family:var(--font-mono); font-size:0.7rem; letter-spacing:0.04em; text-transform:uppercase;
+    font-family:var(--font-mono); font-size:0.75rem; letter-spacing:0.04em; text-transform:uppercase;
     border:1px solid var(--line); padding:0.4em 0.8em; color:var(--ink-soft);
   }
 
@@ -534,7 +540,7 @@
     background:linear-gradient(180deg, color-mix(in srgb, var(--bg) 15%, transparent) 0%, color-mix(in srgb, var(--bg) 45%, transparent) 55%, var(--bg) 97%);
   }
   .play-hint{
-    display:inline-flex; align-items:center; gap:0.5em; font-family:var(--font-mono); font-size:0.68rem;
+    display:inline-flex; align-items:center; gap:0.5em; font-family:var(--font-mono); font-size:0.75rem;
     letter-spacing:0.1em; text-transform:uppercase; color:var(--ink-soft); margin-bottom:1rem;
     opacity:1; transition:opacity .6s ease;
   }
@@ -555,7 +561,7 @@
   .foot-meta{
     margin-top:4rem; padding-top:1.5rem; border-top:1px solid var(--line);
     display:flex; flex-wrap:wrap; justify-content:space-between; gap:0.8rem;
-    font-family:var(--font-mono); font-size:0.68rem; letter-spacing:0.05em; text-transform:uppercase; color:var(--ink-soft);
+    font-family:var(--font-mono); font-size:0.75rem; letter-spacing:0.05em; text-transform:uppercase; color:var(--ink-soft);
   }
 
   @media (max-width:720px){
@@ -564,10 +570,10 @@
     .wrap{width:100%; max-width:100%; padding:0 0.9rem;}
     header.nav{display:flex; padding:0.65rem 0.75rem; justify-content:center;}
     .logo{display:none;}
-    nav.links.nav-mobile-hide{display:flex; width:100%; justify-content:center; flex-wrap:wrap; gap:0.45rem 0.8rem; font-size:0.58rem; letter-spacing:0.04em;}
+    nav.links.nav-mobile-hide{display:flex; width:100%; justify-content:center; flex-wrap:wrap; gap:0.45rem 0.8rem; font-size:0.75rem; letter-spacing:0.04em;}
     nav.links a:not(.pill-btn){padding:0.25em 0;}
     nav.links .pill-btn{margin-top:0.1rem;}
-    .logo em{font-size:0.68rem; white-space:nowrap;}
+    .logo em{font-size:0.75rem; white-space:nowrap;}
     .hero{
       min-height:86svh; justify-content:flex-end;
       padding-top:5.5rem; padding-bottom:4.5rem;
@@ -575,7 +581,7 @@
     .hero .wrap{display:flex; flex-direction:column; align-items:center; text-align:center; overflow:visible;}
     .hero-tag{
       justify-content:center; gap:0.45rem 0.75rem; margin-bottom:1.1rem;
-      font-size:0.6rem; letter-spacing:0.08em; max-width:18rem; line-height:1.35;
+      font-size:0.75rem; letter-spacing:0.08em; max-width:18rem; line-height:1.35;
     }
     .hero-tag span:nth-child(2){display:none;}
     .hero h1{width:100%; max-width:100%; font-size:2.65rem; line-height:0.9; overflow:visible;}
@@ -583,6 +589,8 @@
     .hero h1 span i{white-space:nowrap;}
     .hero-role{font-size:0.95rem; letter-spacing:0.02em; margin-top:1.1rem; max-width:19.5rem; overflow-wrap:anywhere;}
     .hero-quote{font-size:0.95rem; margin-top:1rem; max-width:19.5rem;}
+    .hero-sub{max-width:19.5rem;}
+    .hero-cta{justify-content:center;}
     .scroll-cue{left:50%; bottom:1rem; transform:translateX(-50%);}
     section{padding:3.2rem 0;}
     .section-head{display:grid; gap:1rem; align-items:start; margin-bottom:2rem;}
@@ -595,9 +603,9 @@
     .work-card h3{font-size:1rem;}
     .work-group-head{align-items:center; gap:0.7rem; margin:2.2rem 0 1rem;}
     .work-group-head h3{font-size:1rem; max-width:10.5rem;}
-    .work-group-head span.count{font-size:0.65rem; white-space:nowrap;}
+    .work-group-head span.count{font-size:0.75rem; white-space:nowrap;}
     .work-cta-row{justify-content:stretch; margin-top:2rem;}
-    .work-cta-row .behance-link{width:100%; min-width:0; justify-content:space-between; gap:0.7rem; font-size:0.62rem; letter-spacing:0.04em; line-height:1.2; overflow-wrap:anywhere;}
+    .work-cta-row .behance-link{width:100%; min-width:0; justify-content:space-between; gap:0.7rem; font-size:0.75rem; letter-spacing:0.04em; line-height:1.2; overflow-wrap:anywhere;}
     .behance-link .ring{flex:0 0 1.45rem;}
     .marquee-band{padding:0.85rem 0;}
     .services-grid{grid-template-columns:1fr; gap:0.9rem;}
@@ -616,19 +624,21 @@
     .foot-cta{text-align:center;}
     .play-hint{justify-content:center;}
     .foot-cta h2{font-size:2.55rem; line-height:0.94; margin-bottom:1.25rem; overflow-wrap:anywhere;}
-    .foot-cta a.mail{font-size:1.05rem; word-break:break-all;}
+    .foot-cta a.mail{font-size:1.05rem; word-break:break-all; display:inline-block; color:var(--ink); background:color-mix(in srgb, var(--bg) 88%, transparent); padding:0.45em 0.8em; border-radius:8px;}
+    .foot-links{background:color-mix(in srgb, var(--bg) 88%, transparent); border-radius:8px; padding:0.8em 1em;}
+    .foot-links a{color:var(--ink);}
     .foot-links{justify-content:center; gap:1rem 1.3rem; flex-wrap:wrap;}
     .foot-meta{justify-content:center; text-align:center; margin-top:2.8rem;}
-    .pill-btn{max-width:100%; min-height:44px; padding:0.6em 0.55em 0.6em 0.9em; font-size:0.62rem; letter-spacing:0.04em; line-height:1.15; white-space:normal; text-align:left;}
+    .pill-btn{max-width:100%; min-height:44px; padding:0.6em 0.55em 0.6em 0.9em; font-size:0.75rem; letter-spacing:0.04em; line-height:1.15; white-space:normal; text-align:left;}
     .foot-cta > div{max-width:100%;}
-    .foot-cta .pill-btn{padding:0.6em 0.55em 0.6em 0.9em !important; font-size:0.62rem !important;}
+    .foot-cta .pill-btn{padding:0.6em 0.55em 0.6em 0.9em !important; font-size:0.75rem !important;}
     .pill-btn .ring{flex:0 0 1.45rem; width:1.45rem; height:1.45rem;}
   }
   @media (max-width:380px){
     .wrap{padding:0 0.75rem;}
     header.nav{padding-inline:0.75rem;}
     .logo{font-size:0.82rem;}
-    .logo em{font-size:0.62rem;}
+    .logo em{font-size:0.75rem;}
     .hero h1{font-size:2.28rem;}
     .hero-role, .hero-quote{max-width:18rem;}
     .section-head h2{font-size:1.8rem;}
@@ -671,14 +681,14 @@
   .film-tap i::after{content:""; border-style:solid; border-width:0.7rem 0 0.7rem 1.15rem; border-color:transparent transparent transparent #F3F1E6; margin-left:0.25rem;}
   .film-player.is-paused .film-tap i{opacity:1;}
   .film-tap:focus-visible{outline-offset:-5px;}
-  .film-sound{position:absolute; right:0.7rem; bottom:0.7rem; min-height:44px; border:0; border-radius:999px; padding:0 1.1em; cursor:pointer; background:rgba(18,19,16,0.8); color:#F3F1E6; font-family:var(--font-mono); font-size:0.72rem; letter-spacing:0.08em; text-transform:uppercase;}
+  .film-sound{position:absolute; right:0.7rem; bottom:0.7rem; min-height:44px; border:0; border-radius:999px; padding:0 1.1em; cursor:pointer; background:rgba(18,19,16,0.8); color:#F3F1E6; font-family:var(--font-mono); font-size:0.75rem; letter-spacing:0.08em; text-transform:uppercase;}
   .film-segs{display:flex; gap:4px; margin-top:0.35rem;}
   .film-segs button{flex:1; height:28px; padding:0; border:0; background:transparent; cursor:pointer; display:flex; align-items:center;}
   .film-segs span{display:block; width:100%; height:4px; border-radius:4px; background:var(--line); overflow:hidden;}
   .film-segs span::after{content:""; display:block; height:100%; background:var(--matcha); transform:scaleX(var(--p,0)); transform-origin:left;}
   .film-bar{display:flex; align-items:center; justify-content:space-between; gap:1rem; margin-top:0.3rem;}
   .film-now{min-width:0;}
-  .film-now small{display:block; font-family:var(--font-mono); font-size:0.68rem; letter-spacing:0.08em; color:var(--ink-soft);}
+  .film-now small{display:block; font-family:var(--font-mono); font-size:0.75rem; letter-spacing:0.08em; color:var(--ink-soft);}
   .film-now b{display:block; font-family:var(--font-cond); font-weight:400; text-transform:uppercase; font-size:1.05rem; line-height:1.2;}
   button.film-next{flex:none; border:0; cursor:pointer; min-height:44px;}
   @media (max-width:860px){
@@ -700,14 +710,14 @@
   .ba h3{font-family:var(--font-cond); text-transform:uppercase; font-size:1.15rem; letter-spacing:0.02em;}
   .ba p.how{font-size:0.9rem; color:var(--ink-soft); margin:0.4rem 0 1.3rem; line-height:1.5;}
   .bar-row{display:grid; grid-template-columns:7.5rem 1fr; align-items:center; gap:0.9rem; margin-top:0.7rem;}
-  .bar-row .k{font-family:var(--font-mono); font-size:0.68rem; letter-spacing:0.06em; text-transform:uppercase; color:var(--ink-soft);}
+  .bar-row .k{font-family:var(--font-mono); font-size:0.75rem; letter-spacing:0.06em; text-transform:uppercase; color:var(--ink-soft);}
   .bar{height:2.4rem; background:var(--surface-2); position:relative; overflow:hidden;}
   .bar i{position:absolute; inset:0 auto 0 0; width:var(--w); background:var(--ink-soft); opacity:0.55; transform-origin:left; transform:scaleX(0); transition:transform 1.2s cubic-bezier(.16,.8,.28,1);}
   .bar.after i{background:var(--matcha); opacity:1;}
   .in-view .bar i{transform:scaleX(1);}
   .bar span{position:absolute; left:0.7rem; top:50%; transform:translateY(-50%); font-family:var(--font-cond); font-size:1.15rem; color:var(--ink); z-index:1;}
   .bar.after span{color:#121310;}
-  .src{font-family:var(--font-mono); font-size:0.66rem; letter-spacing:0.04em; color:var(--ink-soft); margin-top:1.4rem; line-height:1.6;}
+  .src{font-family:var(--font-mono); font-size:0.75rem; letter-spacing:0.04em; color:var(--ink-soft); margin-top:1.4rem; line-height:1.6;}
   @media (prefers-reduced-motion: reduce){ .bar i{transform:none; transition:none;} }
   @media (max-width:720px){ .kpi{padding:1.3rem 1.1rem;} .bar-row{grid-template-columns:5.6rem 1fr;} .ba-grid{grid-template-columns:1fr;} .work-grid.feature{grid-template-columns:1fr;} .work-grid.small{grid-template-columns:1fr 1fr;} .work-card .thumb{aspect-ratio:808/632;} }
 
@@ -735,7 +745,7 @@
     <a href="#now">Currently</a>
     <a href="#services">Services</a>
     <a href="#about">About</a>
-    <a class="pill-btn" href="https://www.behance.net/fatimamuhammad28/projects" target="_blank" rel="noopener">Get in touch <span class="ring">&nearr;</span></a>
+    <a class="pill-btn" href="#contact">Get in touch <span class="ring">&darr;</span></a>
   </nav>
 </header>
 
@@ -761,8 +771,13 @@
         <span><i style="--d:0.05">FATIMA</i></span>
         <span><i style="--d:0.18" class="accent">MUHAMMAD</i></span>
       </h1>
-      <p class="hero-role">Creative Lead at <a href="https://drinkpoda.com" target="_blank" rel="noopener">Poda</a>. Conversion-led email, creator partnerships, AI art direction and Shopify for DTC brands.</p>
+      <p class="hero-role">I turn DTC visitors into subscribers and buyers.</p>
+      <p class="hero-sub">Creative Lead at <a href="https://drinkpoda.com" target="_blank" rel="noopener">Poda</a>. Email, Shopify, creators and AI art direction.</p>
       <p class="hero-quote">I make products look like they have a personality problem, in a good way.</p>
+      <div class="hero-cta">
+        <a class="pill-btn" href="mailto:fatimamuhammadshafik@gmail.com?subject=Project%20enquiry">Email me <span class="ring">&nearr;</span></a>
+        <a class="hero-more" href="#results">See the results</a>
+      </div>
     </div>
     <div class="scroll-cue"><span class="bar"></span> Scroll</div>
   </section>
@@ -806,10 +821,10 @@
         <p class="reveal reveal-text" style="--i:1">What changed after I took over email, sign-up and creator outreach at Poda. Pulled straight from Klaviyo and our creator database.</p>
       </div>
       <div class="kpis reveal-stagger">
-        <div class="kpi reveal" style="--i:0"><div class="num">+285%</div><div class="lab">Email-attributed revenue</div><div class="sub">Last 30 days vs the 30 before, Klaviyo</div></div>
-        <div class="kpi reveal" style="--i:1"><div class="num">6.4%</div><div class="lab">Sign-up form submit rate</div><div class="sub">108 sign-ups from one form; most pop-ups sit around 2&ndash;3%</div></div>
-        <div class="kpi reveal" style="--i:2"><div class="num">83%</div><div class="lab">Creators who delivered</div><div class="sub">Up from 26%, on gifted product only, $0 fees</div></div>
-        <div class="kpi reveal" style="--i:3"><div class="num">+29%</div><div class="lab">Opens per email send</div><div class="sub">After switching to plain-text storytelling emails</div></div>
+        <div class="kpi reveal" style="--i:0"><div class="num">+285%</div><div class="lab">Email-attributed revenue</div><div class="sub">Sep 19 to Oct 19, 2026, vs the 30 days before</div></div>
+        <div class="kpi reveal" style="--i:1"><div class="num">6.4%</div><div class="lab">Sign-up form submit rate</div><div class="sub">Best 30 days, 108 sign-ups. All time it&rsquo;s 4.1% (182). The average pop-up gets <a href="https://www.omnisend.com/blog/email-popup-statistics/" target="_blank" rel="noopener">2.1%</a></div></div>
+        <div class="kpi reveal" style="--i:2"><div class="num">83%</div><div class="lab">Creators who delivered</div><div class="sub">September, up from 26%. Gifted first; the top 4 earned paid weekly deals</div></div>
+        <div class="kpi reveal" style="--i:3"><div class="num">+29%</div><div class="lab">Unique opens per send</div><div class="sub">After switching to plain-text stories. The best one hit a 1.37% click rate, 4&times; the average before the switch</div></div>
       </div>
       <div class="ba-grid">
         <div class="ba reveal">
@@ -825,7 +840,7 @@
           <div class="bar-row"><span class="k">Plain text</span><div class="bar after"><i style="--w:72%"></i><span>143 opens / send</span></div></div>
         </div>
       </div>
-      <p class="src reveal">Sources: Klaviyo dashboard, sign-up forms and campaign reports (Oct 19, 2026); Poda Creator Collab Database. Creator rate = full deliverables &divide; resolved collabs, pending excluded. Email: 17-send subscriber series, emails 1&ndash;11 vs 12&ndash;17.</p>
+      <p class="src reveal">Sources: Klaviyo dashboard, sign-up forms and campaign reports (Oct 19, 2026); Poda Creator Collab Database. Creator rate = full deliverables &divide; resolved collabs, pending excluded. Email: 17-send subscriber series, emails 1&ndash;11 vs 12&ndash;17. Pop-up average: Omnisend, 1.24 billion displays, 2025.</p>
       <div class="work-cta-row reveal" style="margin-top:1.6rem"><a class="behance-link" href="https://www.behance.net/gallery/257314471/Creative-Lead-Poda-Marketing-Execution-Results" target="_blank" rel="noopener">Full results case study <span class="ring">&nearr;</span></a></div>
     </div>
   </section>
@@ -846,17 +861,17 @@
       <div class="work-grid feature reveal-stagger">
         <a class="work-card reveal" style="--i:0" href="https://www.behance.net/gallery/257314227/Poda-Storytelling-Email-Sign-Up-Form-Klaviyo-CRO" target="_blank" rel="noopener">
           <div class="thumb"><img src="a/poda-plain-text-storytelling-email.webp" alt="Poda plain-text storytelling email" loading="lazy"><span class="arrow">&nearr;</span></div>
-          <div class="work-meta"><span class="work-tag">CRM &middot; Klaviyo &middot; CRO</span><h3>Storytelling Email + Sign-Up Form</h3><span class="metric"><b>+29%</b> opens per send &middot; <b>6.4%</b> form submit rate</span></div>
+          <div class="work-meta"><span class="work-tag">CRM &middot; Klaviyo &middot; CRO</span><h3>Storytelling Email + Sign-Up Form</h3><span class="metric"><b>+29%</b> opens per send &middot; <b>6.4%</b> sign-up rate in its best 30 days</span></div>
         </a>
         <a class="work-card reveal" style="--i:1" href="https://www.behance.net/gallery/257313065/Poda-Gifted-Creator-Program-26-to-83-Delivery" target="_blank" rel="noopener">
           <div class="thumb"><img src="a/two-creators-at-a-bar-holding-a-poda-matcha-tube.webp" alt="Two creators at a bar holding a Poda matcha tube" loading="lazy"><span class="arrow">&nearr;</span></div>
-          <div class="work-meta"><span class="work-tag">Creator Partnerships</span><h3>Gifted Creator Program</h3><span class="metric"><b>26% &rarr; 83%</b> delivered &middot; <b>47</b> videos, $0 fees</span></div>
+          <div class="work-meta"><span class="work-tag">Creator Partnerships</span><h3>Gifted Creator Program</h3><span class="metric"><b>26% &rarr; 83%</b> delivered &middot; <b>47</b> videos, gifted first</span></div>
         </a>
       </div>
       <div class="work-grid three reveal-stagger">
         <a class="work-card reveal" style="--i:0" href="https://www.behance.net/gallery/257314699/Poda-Family-Lifestyle-AI-Shoot-AI-Art-Direction" target="_blank" rel="noopener">
           <div class="thumb"><img src="a/ai-family-lifestyle-shoot-with-poda-matcha.webp" alt="AI family lifestyle shoot with Poda matcha" loading="lazy"><span class="arrow">&nearr;</span></div>
-          <div class="work-meta"><span class="work-tag">AI Art Direction</span><h3>Family Lifestyle AI Shoot</h3></div>
+          <div class="work-meta"><span class="work-tag">AI Art Direction</span><h3>Family Lifestyle AI Shoot</h3><span class="metric"><b>20+</b> frames, one consistent family, no studio</span></div>
         </a>
         <a class="work-card reveal" style="--i:1" href="https://www.behance.net/gallery/254206557/Poda-Gothic-Bar-Thematic-Product-Shoot" target="_blank" rel="noopener">
           <div class="thumb"><img src="a/ai-alt-bar-shoot-model-sipping-a-matcha-tini.webp" alt="AI alt bar shoot, model sipping a matcha-tini" loading="lazy"><span class="arrow">&nearr;</span></div>
@@ -864,11 +879,11 @@
         </a>
         <a class="work-card reveal" style="--i:2" href="https://www.behance.net/gallery/251684935/Poda-Animated-Shopify-Website-Experience" target="_blank" rel="noopener">
           <div class="thumb"><img src="a/poda-shopify-homepage-the-worlds-first-matcha-in-a-tube.webp" alt="Poda Shopify homepage, the world's first matcha in a tube" loading="lazy"><span class="arrow">&nearr;</span></div>
-          <div class="work-meta"><span class="work-tag">Ecommerce &middot; Shopify</span><h3>Animated Shopify Website</h3></div>
+          <div class="work-meta"><span class="work-tag">Ecommerce &middot; Shopify</span><h3>Animated Shopify Website</h3><span class="metric"><b>Designed and coded</b> by one person, in Liquid</span></div>
         </a>
         <a class="work-card reveal" style="--i:3" href="https://www.behance.net/gallery/252531379/Poda-Interactive-Landing-Page" target="_blank" rel="noopener">
           <div class="thumb"><img src="a/poda-interactive-landing-page.webp" alt="Poda interactive landing page" loading="lazy"><span class="arrow">&nearr;</span></div>
-          <div class="work-meta"><span class="work-tag">Ecommerce &middot; CRO</span><h3>Interactive Landing Page</h3></div>
+          <div class="work-meta"><span class="work-tag">Ecommerce &middot; CRO</span><h3>Interactive Landing Page</h3><span class="metric">Answers what stops a sale: price, prep, bitterness, clumping, coffee</span></div>
         </a>
         <a class="work-card reveal" style="--i:4" href="https://www.behance.net/gallery/254206443/Poda-HTML-Email-Build" target="_blank" rel="noopener">
           <div class="thumb"><img src="a/poda-html-email-build.webp" alt="Poda HTML email build" loading="lazy"><span class="arrow">&nearr;</span></div>
@@ -954,13 +969,13 @@
           <div class="sprockets"><span></span><span></span><span></span><span></span></div>
           <div class="frame-num">N&deg;02: Sign-up &amp; CRO</div>
           <h3>Designed against real objections</h3>
-          <p>Sign-up form converting at 6.4%, and pages rebuilt around what actually stops a sale (price, prep time, bitterness, clumping, coffee dependence), with data deciding what shipped.</p>
+          <p>Sign-up form that hit 6.4% in its best 30 days, and pages rebuilt around what actually stops a sale (price, prep time, bitterness, clumping, coffee dependence), with data deciding what shipped.</p>
         </article>
         <article class="frame reveal" style="--i:2">
           <div class="sprockets"><span></span><span></span><span></span><span></span></div>
           <div class="frame-num">N&deg;03: Creator Partnerships</div>
-          <h3>Gifted, not paid</h3>
-          <p>Sourced creators, studied every feed, wrote a custom brief per creator and followed up personally with texts, videos and voice notes. 26% &rarr; 83% delivery on gifted product alone.</p>
+          <h3>Gifted first, then paid</h3>
+          <p>Sourced creators, studied every feed, wrote a custom brief per creator and followed up personally with texts, videos and voice notes. 26% &rarr; 83% delivery on gifted product, and the top 4 moved to paid weekly deals.</p>
         </article>
         <article class="frame reveal" style="--i:3">
           <div class="sprockets"><span></span><span></span><span></span><span></span></div>
@@ -990,8 +1005,8 @@
 
       <div class="side-note reveal">
         <div class="side-note-text">
-          <span class="label">Also directing &middot; @drinkpoda</span>
-          <b>Matcha People</b>: an ongoing series retelling real people's stories, mostly Angelenos, through AI-generated stop-motion visuals and voiceover. Scripted and directed start to finish, open-ended rather than a fixed episode count. None released yet.
+          <span class="label">Also directing &middot; @linda.and.gary</span>
+          <b>Linda &amp; Gary</b>: a deadpan comic series for Poda. One actor, two fish masks (pink Linda, green Gary) and 35 skits across four sets: husband and wife, the doctor, the job interview and the meeting. Every joke has to land in two seconds with the sound off.
         </div>
       </div>
     </div>
@@ -1010,21 +1025,21 @@
         <a class="service-card reveal" style="--i:0" href="https://www.behance.net/fatimamuhammad28/services/866603/Custom-Shopify-Landing-Page-Design-Development" target="_blank" rel="noopener">
           <h3>Custom Shopify Landing Page Design + Development</h3>
           <div class="service-row">
-            <span class="service-price"><small>From</small>US$750</span>
+            <span class="service-price"><small>From</small>US$450</span>
             <span class="service-arrow">&nearr;</span>
           </div>
         </a>
         <a class="service-card reveal" style="--i:1" href="https://www.behance.net/fatimamuhammad28/services/866601/AI-Product-Shoots-for-CPG-Brands" target="_blank" rel="noopener">
           <h3>AI Product Shoots for CPG Brands</h3>
           <div class="service-row">
-            <span class="service-price"><small>From</small>US$300</span>
+            <span class="service-price"><small>From</small>US$175</span>
             <span class="service-arrow">&nearr;</span>
           </div>
         </a>
         <a class="service-card reveal" style="--i:2" href="https://www.behance.net/fatimamuhammad28/services/866599/Email-Campaign-Design-for-Ecommerce-Brands" target="_blank" rel="noopener">
           <h3>Email Campaign Design for Ecommerce Brands</h3>
           <div class="service-row">
-            <span class="service-price"><small>From</small>US$250</span>
+            <span class="service-price"><small>From</small>US$150</span>
             <span class="service-arrow">&nearr;</span>
           </div>
         </a>
@@ -1071,7 +1086,7 @@
       <span class="play-hint">&#9654; Tap the title to play</span>
       <h2 id="foot-play-trigger" role="button" tabindex="0" aria-label="Play background video">Let's make<br>something.</h2>
       <a class="mail" href="mailto:fatimamuhammadshafik@gmail.com">fatimamuhammadshafik@gmail.com</a>
-      <div style="margin-top:1.6rem;"><a class="pill-btn" style="padding:0.65em 0.65em 0.65em 1.3em; font-size:0.75rem;" href="https://www.behance.net/fatimamuhammad28/projects" target="_blank" rel="noopener">Get in touch <span class="ring">&nearr;</span></a></div>
+      <div style="margin-top:1.6rem;"><a class="pill-btn" style="padding:0.65em 0.65em 0.65em 1.3em; font-size:0.75rem;" href="mailto:fatimamuhammadshafik@gmail.com?subject=Project%20enquiry">Email me <span class="ring">&nearr;</span></a></div>
       <div class="foot-links">
         <a href="mailto:fatimamuhammadshafik@gmail.com">Email</a>
         <a href="https://www.linkedin.com/in/fatiimamuhammad/" target="_blank" rel="noopener">LinkedIn</a>
@@ -1309,7 +1324,7 @@
   .fx-bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
   .fx-in{max-width:1180px;margin:0 auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
   .fx-bar .fx-in{display:flex;align-items:center;gap:12px;padding-block:14px}
-  .fx-crumb{font-family:var(--font-mono);font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin-right:auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .fx-crumb{font-family:var(--font-mono);font-size:0.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin-right:auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
   .fx-btn{font-family:var(--font-mono);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--ink);background:transparent;color:var(--ink);padding:9px 14px;border-radius:999px;cursor:pointer}
   .fx-btn.solid{background:var(--ink);color:var(--bg)}
   .fx-btn:focus-visible,.fx-body button:focus-visible{outline:3px solid var(--flash);outline-offset:3px}
@@ -1317,7 +1332,7 @@
   .fx-head{display:grid;grid-template-columns:1.3fr .7fr;gap:30px;align-items:end}
   .fx-head h2{font-family:var(--font-display);font-size:clamp(2rem,5vw,3.6rem);line-height:.95;margin:.3em 0 0;text-transform:uppercase}
   .fx-head p{font-family:var(--font-serif);font-size:1.15rem;line-height:1.5;margin:14px 0 0;max-width:58ch;color:var(--ink)}
-  .fx-tag{font-family:var(--font-mono);font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--flash)}
+  .fx-tag{font-family:var(--font-mono);font-size:0.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--flash)}
   .fx-facts{display:flex;flex-direction:column;gap:12px}
   .fx-facts b{display:block;font-family:var(--font-display);font-size:2.2rem;line-height:1;color:var(--matcha)}
   .fx-facts span{font-size:.92rem;color:var(--ink-soft)}
@@ -1339,7 +1354,7 @@
   .fx-ads figure{margin:0}
   .fx-ads video{width:100%;aspect-ratio:9/16;object-fit:cover;display:block;border-radius:12px;background:#121310}
   .fx-ads b{display:block;font-family:var(--font-cond);font-weight:400;font-size:1.2rem;line-height:1.2;text-transform:uppercase;margin-top:14px}
-  .fx-ads small{display:block;font-family:var(--font-mono);font-size:.74rem;color:var(--flash);margin-top:4px}
+  .fx-ads small{display:block;font-family:var(--font-mono);font-size:0.75rem;color:var(--flash);margin-top:4px}
   .fx-ads span{display:block;font-size:.98rem;line-height:1.45;color:var(--ink-soft);margin-top:6px}
   @media (max-width:820px){.fx-ads,.fx-ads.n3{grid-template-columns:repeat(2,minmax(0,1fr))}}
   @media (max-width:480px){.fx-ads,.fx-ads.n3{grid-template-columns:minmax(0,320px);justify-content:center}}
@@ -1368,7 +1383,7 @@
   .fx-process h3{font-family:var(--font-display);font-size:clamp(1.6rem,3.6vw,2.6rem);line-height:.95;text-transform:uppercase;margin:.35em 0 .4em}
   .fx-process p{font-family:var(--font-serif);font-size:1.08rem;line-height:1.55;margin:0 0 12px;max-width:52ch}
   .fx-steps{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 16px}
-  .fx-steps span{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--line);padding:6px 10px;border-radius:999px;transition:background .2s,color .2s}
+  .fx-steps span{font-family:var(--font-mono);font-size:0.75rem;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--line);padding:6px 10px;border-radius:999px;transition:background .2s,color .2s}
   .fx-steps span.on{background:var(--matcha);color:var(--surface);border-color:var(--matcha)}
   .fx-process .fx-btns{display:flex;gap:10px;flex-wrap:wrap}
   /* peek preview on "Currently" frames */
@@ -1380,20 +1395,25 @@
   .fx-pip{position:fixed;left:max(14px,env(safe-area-inset-left,0px));bottom:max(14px,env(safe-area-inset-bottom,0px));z-index:120;display:flex;align-items:flex-end;gap:8px;pointer-events:none}
   .fx-pip canvas{width:130px;height:140px;pointer-events:auto;cursor:pointer}
   .fx-bubble{max-width:230px;background:var(--surface);color:var(--ink);border:1px solid var(--ink);border-radius:14px 14px 14px 4px;padding:10px 12px;font-family:var(--font-serif);font-size:.95rem;line-height:1.35;margin-bottom:84px;box-shadow:0 10px 24px -14px rgba(0,0,0,.4);transition:opacity .25s,transform .25s}
+  .work-grid.is-folded .extra{display:none}
+  .work-more{display:flex;justify-content:center;margin:1.6rem 0 0}
+  .work-grid.small.is-folded{display:none}
+  .work-grid.small.is-folded+.work-more{justify-content:flex-start;margin-top:0}
+  .work-more .fx-btn{min-height:44px}
   .fx-bubble.hide{opacity:0;transform:translateY(6px)}
   .fx-pip.off .fx-bubble{display:none}
   .fx-pip.zoom{transition:transform .26s cubic-bezier(.3,1.6,.5,1)}
   /* proof bars */
   .fx-proof{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
   .fx-pf{border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:18px}
-  .fx-pf h4{font-family:var(--font-mono);font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;margin:0 0 14px;color:var(--ink-soft);font-weight:400}
+  .fx-pf h4{font-family:var(--font-mono);font-size:0.75rem;letter-spacing:.08em;text-transform:uppercase;margin:0 0 14px;color:var(--ink-soft);font-weight:400}
   .fx-pr{display:grid;grid-template-columns:4.6rem 1fr;gap:10px;align-items:center;margin:8px 0;font-size:.85rem}
   .fx-pr i{display:block;height:26px;border-radius:4px;background:var(--surface-2);position:relative;overflow:hidden}
   .fx-pr i::after{content:attr(data-v);position:absolute;left:10px;top:50%;transform:translateY(-50%);font-style:normal;font-family:var(--font-mono);font-size:.78rem;color:var(--ink)}
   .fx-pr i b{display:block;height:100%;width:0;background:var(--ink-soft);opacity:.35;transition:width 1.1s cubic-bezier(.2,.8,.2,1)}
   .fx-pr.after i b{background:var(--matcha);opacity:1}
   .fx-pr.after i::after{color:var(--surface)}
-  .fx-cap{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft);margin:-4px 0 0}
+  .fx-cap{font-family:var(--font-mono);font-size:0.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft);margin:-4px 0 0}
   /* flash aim on shoots */
   .fx-flash{position:relative;border-radius:10px;overflow:hidden;cursor:crosshair;touch-action:pan-y;--x:50%;--y:45%}
   .fx-flash img{width:100%;display:block}
@@ -1405,7 +1425,7 @@
   /* website scrolls as you scroll */
   .fx-scrolly{position:relative}
   .fx-browser{position:sticky;top:70px;height:min(74vh,720px);max-width:760px;margin:0 auto;border:1px solid var(--ink);border-radius:12px;overflow:hidden;background:var(--surface);display:flex;flex-direction:column}
-  .fx-chrome{display:flex;align-items:center;gap:6px;padding:9px 12px;border-bottom:1px solid var(--line);font-family:var(--font-mono);font-size:.72rem;color:var(--ink-soft)}
+  .fx-chrome{display:flex;align-items:center;gap:6px;padding:9px 12px;border-bottom:1px solid var(--line);font-family:var(--font-mono);font-size:0.75rem;color:var(--ink-soft)}
   .fx-chrome i{width:9px;height:9px;border-radius:50%;background:var(--line);display:block}
   .fx-chrome span{margin-left:10px;padding:3px 10px;border-radius:999px;background:var(--surface-2)}
   .fx-vp{flex:1;overflow:hidden;position:relative}
@@ -1420,13 +1440,15 @@
   .fx-cmp .top img{height:100%;object-fit:cover}
   .fx-cmp .hd{position:absolute;top:0;bottom:0;left:var(--p);width:2px;background:var(--flash);transform:translateX(-1px)}
   .fx-cmp .hd::after{content:'';position:absolute;top:50%;left:50%;width:34px;height:34px;border-radius:50%;background:var(--flash);transform:translate(-50%,-50%);box-shadow:0 4px 14px rgba(0,0,0,.3)}
-  .fx-cmp .lb{position:absolute;bottom:10px;font-family:var(--font-mono);font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;background:rgba(255,255,255,.88);color:#1b1b16;padding:4px 8px;border-radius:999px}
+  .fx-cmp .lb{position:absolute;bottom:10px;font-family:var(--font-mono);font-size:0.75rem;letter-spacing:.06em;text-transform:uppercase;background:rgba(255,255,255,.88);color:#1b1b16;padding:4px 8px;border-radius:999px}
   .fx-cmp .lb.l{left:10px}.fx-cmp .lb.r{right:10px}
   .fx-cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
   .fx-dh{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:26px 0 12px}
   .fx-dh h3{font-family:var(--font-display);font-size:clamp(1.4rem,3vw,2rem);text-transform:uppercase;margin:0;line-height:1}
   #about .about-portrait img{transition:filter .1s linear}
-  @media (max-width:820px){.fx-head,.fx-process{grid-template-columns:1fr}.fx-pip canvas{width:80px;height:95px}.fx-bubble{max-width:180px;font-size:.85rem;margin-bottom:60px}.fx-peek{display:none}}
+  @media (max-width:820px){.fx-head,.fx-process{grid-template-columns:1fr}.fx-pip canvas{width:80px;height:95px}.fx-pip{gap:2px;right:10px}.fx-bubble{max-width:250px;font-size:.8rem;line-height:1.3;padding:7px 10px;margin-bottom:6px;border-radius:12px 12px 12px 3px}.fx-peek{display:none}}
+  @media (min-width:821px) and (max-width:1439.98px){.fx-pip{left:4px;bottom:4px;gap:0}.fx-pip canvas{width:100px;height:112px}.fx-bubble{max-width:300px;font-size:.85rem;line-height:1.3;padding:8px 11px;margin-bottom:8px}}
+  @media (min-width:1440px){.fx-pip{flex-direction:column-reverse;align-items:flex-start;gap:0}.fx-bubble{max-width:calc((100vw - 1180px)/2 + 24px);margin-bottom:-22px;font-size:.88rem;padding:9px 10px}}
   @media (prefers-reduced-motion:reduce){.fx-sheet,.fx-lb,.fx-wall img,.fx-peek{transition:none}}
 </style>
 
@@ -1463,8 +1485,8 @@ var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 function L(n){return 'a/il'+n+'-l.webp'} function T(n){return 'a/il'+n+'.webp'}
 var WALL=[11,7,12,5,22,0,1,6,8,13,14,15,16,17,18,4,27,32,43,46,48,49,20,21,26,33,28,29,30,31,3];
 var D={
- 'Storytelling Email + Sign-Up Form':{pip:'Plain-text emails beat the pretty ones. Those are real Klaviyo screens.',tag:'CRM · Klaviyo · CRO',text:'I swapped polished templates for short, lowercase, friend-to-friend emails with one photo and one story, then designed a sign-up form with no discount offer.',facts:[['+29%','opens per send'],['+285%','email-attributed revenue'],['6.4%','sign-up form submit rate']],proof:[['Opens per send',['Before',111,'111'],['After',143,'143'],'+29% after the switch to plain-text stories'],['Sign-up form submit rate',['All time',4.1,'4.1% · 182 sign-ups'],['Best 30 days',6.4,'6.4% · 108 sign-ups'],'No discount offered, just the story']],wide:1,imgs:['a/kv_home_performance.webp','a/kv_campaigns.webp','a/kv_flows_list.webp','a/kv_welcome_flow_builder.webp','a/kv_post_purchase_flow_builder.webp'],cap:'Straight from the Klaviyo account: performance summary, campaigns, live flows and flow builders.'},
- 'Gifted Creator Program':{pip:'26% to 83%, with zero paid fees. Mostly politeness and persistence.',tag:'Creator partnerships',text:'Read every creator\'s feed, wrote each one a custom brief in their own style, and followed up personally until they posted.',facts:[['83%','delivered, up from 26%'],['47','videos and posts'],['$0','in creator fees']],proof:[['Creators who actually posted',['Before',26,'26% · 27 of 104'],['After',83,'83% · 20 of 24'],'Custom briefs and personal follow-ups'],['What it cost',['Paid fees',0,'$0'],['Videos & posts',47,'47'],'Gifted product only']],imgs:['a/C1_cover_creator_ugc.webp','a/C2_creator_story_cards.webp','a/C3_creator_reviews.webp']},
+ 'Storytelling Email + Sign-Up Form':{pip:'Plain-text emails beat the pretty ones. Those are real Klaviyo screens.',tag:'CRM · Klaviyo · CRO',text:'I swapped polished templates for short, lowercase, friend-to-friend emails with one photo and one story, then designed a sign-up form with no discount offer.',facts:[['+29%','opens per send'],['+285%','email-attributed revenue, Sep 19 to Oct 19'],['6.4%','sign-up rate, best 30 days (4.1% all time)']],proof:[['Opens per send',['Before',111,'111'],['After',143,'143'],'+29% after the switch to plain-text stories'],['Sign-up form submit rate',['All time',4.1,'4.1% · 182 sign-ups'],['Best 30 days',6.4,'6.4% · 108 sign-ups'],'No discount offered, just the story']]},
+ 'Gifted Creator Program':{pip:'26% to 83%, on gifted matcha. Mostly politeness and persistence.',tag:'Creator partnerships',text:'Read every creator\'s feed, wrote each one a custom brief in their own style, and followed up personally until they posted.',facts:[['83%','delivered, up from 26%'],['47','videos and posts'],['$0','in creator fees']],proof:[['Creators who actually posted',['Before',26,'26% · 27 of 104'],['After',83,'83% · 20 of 24'],'Custom briefs and personal follow-ups'],['What it cost',['Paid fees',0,'$0'],['Videos & posts',47,'47'],'Gifted product only']],imgs:['a/C1_cover_creator_ugc.webp','a/C2_creator_story_cards.webp','a/C3_creator_reviews.webp']},
  'Animated Shopify Website':{pip:'She designed it and coded it. Keep scrolling.',tag:'Ecommerce · Shopify',text:'Designed and coded in Liquid, HTML, CSS and JS, with the matcha-smear animation kept light on mobile. Keep scrolling and the homepage scrolls with you.',facts:[['5','buying objections answered'],['1','person designing and coding']],scrolly:'a/site.webp'},
  'Interactive Landing Page':{tag:'Ecommerce · CRO',text:'A landing page rebuilt around what stops a sale: price, prep time, bitterness, clumping and coffee habits.',imgs:['a/c05.webp','a/S3_product_section.webp']},
  'Family Lifestyle AI Shoot':{pip:'No studio, no cast. All AI, all art directed.',tag:'AI art direction',text:'A warm family morning, directed end to end with AI: casting, wardrobe, set, light and where the tube sits in the frame.',flash:['a/c02.webp']},
@@ -1491,7 +1513,7 @@ var sheet=document.getElementById('fxSheet'),body=document.getElementById('fxBod
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 
 /* project sheets use the same images, videos and words as the Behance projects */
-var BH={"Storytelling Email + Sign-Up Form": {"name": "Poda: Storytelling Email + Sign-Up Form (Klaviyo CRO)", "desc": "Klaviyo email and sign-up work for Poda, matcha in a tube. I moved the subscriber series from designed templates to short, plain-text storytelling emails written in the founder's voice: one story, one photo, one link, no AI-sounding lines. Unique opens per send rose 29% (111 to 143), Email 13 hit a 1.37% click rate, the sign-up form converts at 6.4% (108 sign-ups), and email-attributed revenue rose 285% over 30 days. Source: Klaviyo, Oct 19 2026.", "imgs": ["a/bh_257314227_0.webp", "a/bh_257314227_1.webp", "a/bh_257314227_2.webp", "a/bh_257314227_3.webp", "a/bh_257314227_4.webp"], "vids": [], "mp4": [], "url": "https://www.behance.net/gallery/257314227/"}, "Gifted Creator Program": {"name": "Poda: Gifted Creator Program (26% to 83% Delivery)", "desc": "Gifted-first creator program for Poda, matcha in a tube. I studied every creator's feed, wrote each one a custom brief built on their own past videos, and followed up personally with texts, videos and voice notes. Delivery went from 26% (27 of 104, Apr-May) to 83% (20 of 24, September). 34 creator collab reels are live on @drinkpoda since September, and 4 top creators moved to paid weekly deals. Source: Poda Creator Collab Database and @drinkpoda reels, Nov 5 2026.", "imgs": ["a/bh_257313065_0.webp", "a/bh_257313065_1.webp", "a/bh_257313065_2.webp", "a/bh_257313065_3.webp", "a/bh_257313065_4.webp"], "vids": [], "mp4": [], "url": "https://www.behance.net/gallery/257313065/"}, "Family Lifestyle AI Shoot": {"name": "Poda: Family Lifestyle AI Shoot (AI Art Direction)", "desc": "An AI-directed family lifestyle shoot for Poda, matcha in a tube. The brief: show matcha fitting into a real, messy family day, not a wellness ritual. One believable family kept consistent across 20+ frames, a lived-in house, kids, laundry, cookie batter and the pool, with the tube always present but never posed like an ad. Concept, casting, set, light and product placement directed end to end with AI.", "imgs": ["a/bh_257314699_0.webp", "a/bh_257314699_1.webp", "a/bh_257314699_2.webp", "a/bh_257314699_3.webp", "a/bh_257314699_4.webp"], "vids": [], "mp4": [], "url": "https://www.behance.net/gallery/257314699/"}, "Alt Bar Thematic Shoot": {"name": "Poda Gothic Bar Thematic Product Shoot", "desc": "", "imgs": ["a/bh_254206557_0.webp", "a/bh_254206557_1.webp", "a/bh_254206557_2.webp", "a/bh_254206557_3.webp", "a/bh_254206557_4.webp", "a/bh_254206557_5.webp", "a/bh_254206557_6.webp", "a/bh_254206557_7.webp", "a/bh_254206557_8.webp", "a/bh_254206557_9.webp", "a/bh_254206557_10.webp", "a/bh_254206557_11.webp", "a/bh_254206557_12.webp"], "vids": [], "mp4": [], "url": "https://www.behance.net/gallery/254206557/"}, "Animated Shopify Website": {"name": "Poda - Animated Shopify Website Experience", "desc": "Designed and built an animated Shopify landing page for Poda, a matcha brand making premium matcha feel simple, fun, and approachable.\nThe project focuses on bold typography, fresh visual direction, playful section transitions, and smooth scroll-based interactions. I created the experience using Shopify Liquid, CSS, and JavaScript, with the goal of making the website feel as easy and satisfying as the product itself.", "imgs": [], "vids": [["https://www-ccv.adobe.io/v1/player/ccv/IXz9kUPsFLp/embed", 600, 337]], "mp4": [], "url": "https://www.behance.net/gallery/251684935/"}, "Interactive Landing Page": {"name": "Poda Interactive Landing Page", "desc": "This project redesigns Poda’s homepage into a more conversion-focused, motion-rich landing page while keeping the brand soft, playful, and premium.  \nThe goal was to make the product feel instantly understandable: squeeze, stir, sip. The page uses cursor-reactive matcha smear motion, floating product visuals, tactile keyboard-style buttons, soft scroll reveals, looped lifestyle videos, and clearer product storytelling to make the experience feel alive without turning it into a cartoon.  \nThe design balances fun and trust: bold headlines, gentle green and pink accents, product proof, reviews, comparison moments, and a sticky product CTA that keeps the buying path close without interrupting the scroll.", "imgs": [], "vids": [["https://www-ccv.adobe.io/v1/player/ccv/PibApAfP_bI/embed", 600, 325]], "mp4": [], "url": "https://www.behance.net/gallery/252531379/"}, "HTML Email Build": {"name": "Poda HTML Email Build", "desc": "A responsive HTML email build for Poda, turning the campaign visuals into a scrollable inbox experience with a clear hook, product proof, and simple action.", "imgs": [], "vids": [["https://www-ccv.adobe.io/v1/player/ccv/6tJWZU7bjJ4/embed", 600, 800]], "mp4": [], "url": "https://www.behance.net/gallery/254206443/"}, "How It Works GIFs": {"name": "Poda How It Works GIFs", "desc": "Three short motion loops showing the product in use: squeeze the matcha paste, add water, finish over ice.\n\n01 squeeze poda\n02 add water\n03 add ice\n\nDesigned as simple product education for social and email, making the first try feel easy without a long explanation.", "imgs": [], "vids": [], "mp4": ["a/bh_254206749_0.mp4", "a/bh_254206749_1.mp4", "a/bh_254206749_2.mp4"], "url": "https://www.behance.net/gallery/254206749/"}, "Wehshi Lab Stickers": {"name": "Cat Themed Sticker Pack", "desc": "", "imgs": ["a/bh_224381669_0.webp", "a/bh_224381669_1.webp"], "vids": [], "mp4": [], "url": "https://www.behance.net/gallery/224381669/"}, "Animevania Key Visual": {"name": "Animevania - Neon Skyline Key Visual", "desc": "", "imgs": ["a/bh_251262149_0.webp", "a/bh_251262149_1.webp", "a/bh_251262149_2.webp", "a/bh_251262149_3.webp", "a/bh_251262149_4.webp", "a/bh_251262149_5.webp"], "vids": [], "mp4": [], "url": "https://www.behance.net/gallery/251262149/"}, "Online Pharmacy Campaign": {"name": "Creative Ad Campaign for an Online Pharmacy", "desc": "", "imgs": ["a/bh_249797469_0.webp", "a/bh_249797469_1.webp", "a/bh_249797469_2.webp"], "vids": [], "mp4": [], "url": "https://www.behance.net/gallery/249797469/"}, "Perch Banners": {"name": "Banner Design - Perch", "desc": "", "imgs": ["a/bh_233905863_0.webp", "a/bh_233905863_1.webp"], "vids": [], "mp4": [], "url": "https://www.behance.net/gallery/233905863/"}, "Skatepark Pakistan": {"name": "Skatepark | Pakistan", "desc": "", "imgs": ["a/bh_224381739_0.webp"], "vids": [], "mp4": [], "url": "https://www.behance.net/gallery/224381739/"}};
+var BH={"Storytelling Email + Sign-Up Form": {"name": "Poda: Storytelling Email + Sign-Up Form (Klaviyo CRO)", "desc": "Klaviyo email and sign-up work for Poda, matcha in a tube. I moved the subscriber series from designed templates to short, plain-text storytelling emails written in the founder's voice: one story, one photo, one link, no AI-sounding lines. Unique opens per send rose 29% (111 to 143), Email 13 hit a 1.37% click rate, the sign-up form hit 6.4% in its best 30 days (108 sign-ups; 4.1% all time), and email-attributed revenue rose 285% from Sep 19 to Oct 19 against the 30 days before. Source: Klaviyo, Oct 19 2026.", "imgs": ["a/bh_257314227_0.webp", "a/bh_257314227_1.webp", "a/bh_257314227_2.webp", "a/bh_257314227_3.webp", "a/bh_257314227_4.webp"], "vids": [], "mp4": [], "url": "https://www.behance.net/gallery/257314227/"}, "Gifted Creator Program": {"name": "Poda: Gifted Creator Program (26% to 83% Delivery)", "desc": "Gifted-first creator program for Poda, matcha in a tube. I studied every creator's feed, wrote each one a custom brief built on their own past videos, and followed up personally with texts, videos and voice notes. Delivery went from 26% (27 of 104, Apr-May) to 83% (20 of 24, September). 34 creator collab reels are live on @drinkpoda since September, and 4 top creators moved to paid weekly deals. Source: Poda Creator Collab Database and @drinkpoda reels, Nov 5 2026.", "imgs": ["a/bh_257313065_0.webp", "a/bh_257313065_1.webp", "a/bh_257313065_2.webp", "a/bh_257313065_3.webp", "a/bh_257313065_4.webp"], "vids": [], "mp4": [], "url": "https://www.behance.net/gallery/257313065/"}, "Family Lifestyle AI Shoot": {"name": "Poda: Family Lifestyle AI Shoot (AI Art Direction)", "desc": "An AI-directed family lifestyle shoot for Poda, matcha in a tube. The brief: show matcha fitting into a real, messy family day, not a wellness ritual. One believable family kept consistent across 20+ frames, a lived-in house, kids, laundry, cookie batter and the pool, with the tube always present but never posed like an ad. Concept, casting, set, light and product placement directed end to end with AI.", "imgs": ["a/bh_257314699_0.webp", "a/bh_257314699_1.webp", "a/bh_257314699_2.webp", "a/bh_257314699_3.webp", "a/bh_257314699_4.webp"], "vids": [], "mp4": [], "url": "https://www.behance.net/gallery/257314699/"}, "Alt Bar Thematic Shoot": {"name": "Poda Gothic Bar Thematic Product Shoot", "desc": "", "imgs": ["a/bh_254206557_0.webp", "a/bh_254206557_1.webp", "a/bh_254206557_2.webp", "a/bh_254206557_3.webp", "a/bh_254206557_4.webp", "a/bh_254206557_5.webp", "a/bh_254206557_6.webp", "a/bh_254206557_7.webp", "a/bh_254206557_8.webp", "a/bh_254206557_9.webp", "a/bh_254206557_10.webp", "a/bh_254206557_11.webp", "a/bh_254206557_12.webp"], "vids": [], "mp4": [], "url": "https://www.behance.net/gallery/254206557/"}, "Animated Shopify Website": {"name": "Poda - Animated Shopify Website Experience", "desc": "Designed and built an animated Shopify landing page for Poda, a matcha brand making premium matcha feel simple, fun, and approachable.\nThe project focuses on bold typography, fresh visual direction, playful section transitions, and smooth scroll-based interactions. I created the experience using Shopify Liquid, CSS, and JavaScript, with the goal of making the website feel as easy and satisfying as the product itself.", "imgs": [], "vids": [["https://www-ccv.adobe.io/v1/player/ccv/IXz9kUPsFLp/embed", 600, 337]], "mp4": [], "url": "https://www.behance.net/gallery/251684935/"}, "Interactive Landing Page": {"name": "Poda Interactive Landing Page", "desc": "This project redesigns Poda’s homepage into a more conversion-focused, motion-rich landing page while keeping the brand soft, playful, and premium.  \nThe goal was to make the product feel instantly understandable: squeeze, stir, sip. The page uses cursor-reactive matcha smear motion, floating product visuals, tactile keyboard-style buttons, soft scroll reveals, looped lifestyle videos, and clearer product storytelling to make the experience feel alive without turning it into a cartoon.  \nThe design balances fun and trust: bold headlines, gentle green and pink accents, product proof, reviews, comparison moments, and a sticky product CTA that keeps the buying path close without interrupting the scroll.", "imgs": [], "vids": [["https://www-ccv.adobe.io/v1/player/ccv/PibApAfP_bI/embed", 600, 325]], "mp4": [], "url": "https://www.behance.net/gallery/252531379/"}, "HTML Email Build": {"name": "Poda HTML Email Build", "desc": "A responsive HTML email build for Poda, turning the campaign visuals into a scrollable inbox experience with a clear hook, product proof, and simple action.", "imgs": [], "vids": [["https://www-ccv.adobe.io/v1/player/ccv/6tJWZU7bjJ4/embed", 600, 800]], "mp4": [], "url": "https://www.behance.net/gallery/254206443/"}, "How It Works GIFs": {"name": "Poda How It Works GIFs", "desc": "Three short motion loops showing the product in use: squeeze the matcha paste, add water, finish over ice.\n\n01 squeeze poda\n02 add water\n03 add ice\n\nDesigned as simple product education for social and email, making the first try feel easy without a long explanation.", "imgs": [], "vids": [], "mp4": ["a/bh_254206749_0.mp4", "a/bh_254206749_1.mp4", "a/bh_254206749_2.mp4"], "url": "https://www.behance.net/gallery/254206749/"}, "Wehshi Lab Stickers": {"name": "Cat Themed Sticker Pack", "desc": "", "imgs": ["a/bh_224381669_0.webp", "a/bh_224381669_1.webp"], "vids": [], "mp4": [], "url": "https://www.behance.net/gallery/224381669/"}, "Animevania Key Visual": {"name": "Animevania - Neon Skyline Key Visual", "desc": "", "imgs": ["a/bh_251262149_0.webp", "a/bh_251262149_1.webp", "a/bh_251262149_2.webp", "a/bh_251262149_3.webp", "a/bh_251262149_4.webp", "a/bh_251262149_5.webp"], "vids": [], "mp4": [], "url": "https://www.behance.net/gallery/251262149/"}, "Online Pharmacy Campaign": {"name": "Creative Ad Campaign for an Online Pharmacy", "desc": "", "imgs": ["a/bh_249797469_0.webp", "a/bh_249797469_1.webp", "a/bh_249797469_2.webp"], "vids": [], "mp4": [], "url": "https://www.behance.net/gallery/249797469/"}, "Perch Banners": {"name": "Banner Design - Perch", "desc": "", "imgs": ["a/bh_233905863_0.webp", "a/bh_233905863_1.webp"], "vids": [], "mp4": [], "url": "https://www.behance.net/gallery/233905863/"}, "Skatepark Pakistan": {"name": "Skatepark | Pakistan", "desc": "", "imgs": ["a/bh_224381739_0.webp"], "vids": [], "mp4": [], "url": "https://www.behance.net/gallery/224381739/"}};
 Object.keys(BH).forEach(function(k){var b=BH[k],d=D[k];if(!d)return;
   if(b.desc)d.text=b.desc;if(k==='Gifted Creator Program')delete d.facts;delete d.proof;delete d.cap;delete d.wide;delete d.tall;
   d.vids=b.vids;d.mp4=b.mp4;d.behance=b.url;
@@ -1555,11 +1577,16 @@ if(g3){var by={};g3.querySelectorAll('.work-card').forEach(function(c){var h=c.q
     nc.dataset.fx='Instagram Carousels';nc.classList.add('in-view');nc.style.opacity='';nc.addEventListener('click',function(e){e.preventDefault();openSheet('Instagram Carousels')});by['Instagram Carousels']=nc;}
   [['Matcha Recipe Book','a/rb1.webp','Poda matcha recipe book cover, hand-drawn people around a table','Lead Magnet · Print'],['Recipe Book Sign-Up Form','a/rf1.webp','Poda sign-up form offering a free matcha recipe book','Klaviyo · Sign-Up Form']].forEach(function(x){if(!src)return;var c=src.cloneNode(true);c.setAttribute('href','#');c.removeAttribute('target');var im=c.querySelector('img');im.src=x[1];im.alt=x[2];c.querySelector('.work-tag').textContent=x[3];c.querySelector('h3').textContent=x[0];c.dataset.fx=x[0];c.classList.add('in-view');c.addEventListener('click',function(e){e.preventDefault();openSheet(x[0])});by[x[0]]=c;});
   ['Animated Shopify Website','Interactive Landing Page','Family Lifestyle AI Shoot','Alt Bar Thematic Shoot','Instagram Carousels','Matcha Recipe Book','Recipe Book Sign-Up Form','HTML Email Build','How It Works GIFs'].forEach(function(k,i){var c=by[k];if(c){c.style.setProperty('--i',i);g3.appendChild(c);}});}
-/* the archive link opens the illustration wall here */
+/* lead with the strongest work, keep the rest one tap away */
+function fold(grid,keep,label){if(!grid)return;var rest=[].slice.call(grid.querySelectorAll('.work-card'),keep);if(!rest.length)return;
+  grid.classList.add('is-folded');rest.forEach(function(c){c.classList.add('extra')});
+  var row=document.createElement('div');row.className='work-more';row.innerHTML='<button class="fx-btn" type="button" aria-expanded="false"></button>';
+  var b=row.firstChild,txt='Show '+rest.length+' '+label;b.textContent=txt;
+  b.addEventListener('click',function(){var folded=grid.classList.toggle('is-folded');b.textContent=folded?txt:'Show fewer';b.setAttribute('aria-expanded',String(!folded));if(!folded){rest.forEach(function(c){c.classList.add('in-view')});rest[0].focus({preventScroll:true});}});
+  grid.parentNode.insertBefore(row,grid.nextSibling);}
+fold(g3,3,'more Poda projects');
+fold(document.querySelector('#work .work-grid.small'),0,'earlier projects');
 
-/* Currently: Linda & Gary replaces Matcha People */
-var sn=document.querySelector('#now .side-note-text');
-if(sn) sn.innerHTML='<span class="label">Also directing · @linda.and.gary</span><b>Linda &amp; Gary</b>: a deadpan comic series for Poda. One actor, two fish masks (pink Linda, green Gary) and 35 skits across four sets: husband and wife, the doctor, the job interview and the meeting. Every joke has to land in two seconds with the sound off.';
 /* About photo: greyscale to full colour as it scrolls up */
 var ph=document.querySelector('#about .about-portrait img');
 if(ph){function tint(){var r=ph.getBoundingClientRect(),p=Math.min(1,Math.max(0,(innerHeight-r.top)/(innerHeight*.75)));ph.style.filter='grayscale('+(1-p)+') saturate('+(0.6+p*0.6)+') contrast(1.02)';}
@@ -1594,7 +1621,7 @@ if(vid){
 
 /* "Currently" frames: hover to peek at the work behind each one */
 var peek=document.getElementById('fxPeek'),pimg=peek.querySelector('img');
-var PEEK=['a/kv_home_performance.webp','a/S3_product_section.webp','a/C1_cover_creator_ugc.webp','a/c03.webp','a/poda-what-is-poda-1.webp','a/c04.webp','a/c02.webp'];
+var PEEK=['a/bh_257314227_3.webp','a/S3_product_section.webp','a/C1_cover_creator_ugc.webp','a/c03.webp','a/poda-what-is-poda-1.webp','a/c04.webp','a/c02.webp'];
 document.querySelectorAll('#now .frame').forEach(function(f,i){if(!PEEK[i])return;
   f.addEventListener('pointerenter',function(){pimg.src=PEEK[i];peek.classList.add('on')});
   f.addEventListener('pointermove',function(e){peek.style.left=e.clientX+'px';peek.style.top=e.clientY+'px'});
@@ -1645,7 +1672,7 @@ var MAD=[['hey.','excuse me?','ow. rude.','who keeps touching me'],['HEY. stop.'
 var FAINT=['oh no... the clicking... it\'s too much...','tell Fatima... she was a great designer...','*dramatically faints*','I see a light... it\'s a hover state...','goodbye cruel portfolio'];
 var REVIVE=['jk I\'m fine','I\'m back. did you miss me','that was a test. you failed.','resurrected. still mad.'];
 var BORED=['*hums elevator music*','I\'ve been staring at this portfolio all day. it\'s good.','is anyone gonna hire her or','you scroll, I jiggle. teamwork.','*does a little spin for no reason*','I\'m not sticky. you\'re sticky.','do you think I have a skeleton. be honest.','if I stand very still I\'m a gummy bear'];
-var HOV={'Storytelling Email + Sign-Up Form':'she ditched fancy emails for plain-text stories. opens went UP. wild.','Gifted Creator Program':'she got creators to actually post. for free. witchcraft.','Animated Shopify Website':'she designed AND coded this website. show-off.','Interactive Landing Page':'a landing page that answers your doubts before you even have them','Family Lifestyle AI Shoot':'a whole family photoshoot. made with AI. nobody had to say cheese.','Alt Bar Thematic Shoot':'a goth bar shoot. moody. like me on a Monday.','Instagram Carousels':'swipe swipe swipe. big loud type. you WILL stop scrolling.','Matcha Recipe Book':'a recipe book made with real creators. I can\'t cook. no hands.','Recipe Book Sign-Up Form':'one easy question, then your email. sneaky smart.','HTML Email Build':'a hand-coded email. she typed every tag. with her fingers.','How It Works GIFs':'GIFs that explain the product faster than I can blink. I can\'t blink.','Wehshi Lab Stickers':'stickers!! I want to be a sticker when I grow up','Animevania Key Visual':'a neon anime city. I\'d live there. rent is probably crazy.','Online Pharmacy Campaign':'a medicine delivery ad. the doctor has a scooter. iconic.','Perch Banners':'banners for desk chairs. sit down for this one.','Skatepark Pakistan':'a skatepark poster. I can\'t skate. no legs. no board. no hope.'};
+var HOV={'Storytelling Email + Sign-Up Form':'she ditched fancy emails for plain-text stories. opens went UP. wild.','Gifted Creator Program':'she got creators to actually post. for matcha. witchcraft.','Animated Shopify Website':'she designed AND coded this website. show-off.','Interactive Landing Page':'a landing page that answers your doubts before you even have them','Family Lifestyle AI Shoot':'a whole family photoshoot. made with AI. nobody had to say cheese.','Alt Bar Thematic Shoot':'a goth bar shoot. moody. like me on a Monday.','Instagram Carousels':'swipe swipe swipe. big loud type. you WILL stop scrolling.','Matcha Recipe Book':'a recipe book made with real creators. I can\'t cook. no hands.','Recipe Book Sign-Up Form':'one easy question, then your email. sneaky smart.','HTML Email Build':'a hand-coded email. she typed every tag. with her fingers.','How It Works GIFs':'GIFs that explain the product faster than I can blink. I can\'t blink.','Wehshi Lab Stickers':'stickers!! I want to be a sticker when I grow up','Animevania Key Visual':'a neon anime city. I\'d live there. rent is probably crazy.','Online Pharmacy Campaign':'a medicine delivery ad. the doctor has a scooter. iconic.','Perch Banners':'banners for desk chairs. sit down for this one.','Skatepark Pakistan':'a skatepark poster. I can\'t skate. no legs. no board. no hope.'};
 
 if('IntersectionObserver' in window){var sio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var hit=LINES.filter(function(l){return e.target.matches(l[0])})[0];if(hit)react(hit[1],hit[0]);}})},{threshold:.35});
   LINES.forEach(function(l){var el=document.querySelector(l[0]);if(el)sio.observe(el)});}
