@@ -553,18 +553,18 @@
   }
 
   @media (max-width:720px){
-    html{scroll-padding-top:4.5rem;}
+    html{scroll-padding-top:3.5rem;}
     body{min-width:0;}
     .wrap{width:100%; max-width:100%; padding:0 0.9rem;}
     header.nav{display:flex; padding:0.65rem 0.75rem; justify-content:center;}
     .logo{display:none;}
     nav.links.nav-mobile-hide{display:flex; width:100%; justify-content:center; flex-wrap:wrap; gap:0.45rem 0.8rem; font-size:0.75rem; letter-spacing:0.04em;}
     nav.links a:not(.pill-btn){padding:0.25em 0;}
-    nav.links .pill-btn{margin-top:0.1rem;}
+    nav.links .pill-btn{display:none;}
     .logo em{font-size:0.75rem; white-space:nowrap;}
     .hero{
-      min-height:86svh; justify-content:flex-end;
-      padding-top:5.5rem; padding-bottom:4.5rem;
+      min-height:100svh; justify-content:center;
+      padding-top:4rem; padding-bottom:7rem; /* room for the slime */
     }
     .hero .wrap{display:flex; flex-direction:column; align-items:center; text-align:center; overflow:visible;}
     .hero-tag{
@@ -579,7 +579,7 @@
     .hero-quote{font-size:0.95rem; margin-top:1rem; max-width:19.5rem;}
     .hero-sub{max-width:19.5rem;}
     .hero-cta{justify-content:center;}
-    .scroll-cue{left:50%; bottom:1rem; transform:translateX(-50%);}
+    .scroll-cue{display:none;}
     section{padding:3.2rem 0;}
     .section-head{display:grid; gap:1rem; align-items:start; margin-bottom:2rem;}
     .section-head h2{font-size:2.05rem; line-height:0.94; overflow-wrap:anywhere;}
@@ -621,6 +621,7 @@
     .foot-cta .pill-btn{padding:0.6em 0.55em 0.6em 0.9em !important; font-size:0.75rem !important;}
     .pill-btn .ring{flex:0 0 1.45rem; width:1.45rem; height:1.45rem;}
   }
+  @media (max-width:720px) and (max-height:600px){ .hero-quote{display:none;} }
   @media (max-width:380px){
     .wrap{padding:0 0.75rem;}
     header.nav{padding-inline:0.75rem;}
