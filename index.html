@@ -523,10 +523,14 @@
     background:linear-gradient(180deg, color-mix(in srgb, var(--bg) 15%, transparent) 0%, color-mix(in srgb, var(--bg) 45%, transparent) 55%, var(--bg) 97%);
   }
   .play-hint{
-    display:inline-flex; align-items:center; gap:0.5em; font-family:var(--font-mono); font-size:0.75rem;
-    letter-spacing:0.1em; text-transform:uppercase; color:var(--ink-soft); margin-bottom:1rem;
+    display:inline-flex; align-items:flex-start; gap:0.5rem; font-family:var(--font-cond); font-size:1.35rem; line-height:1.1;
+    letter-spacing:0.03em; text-transform:uppercase; color:var(--ink); margin-bottom:0.5rem; cursor:pointer;
     opacity:1; transition:opacity .6s ease;
   }
+  .play-hint svg{flex:none; margin-top:0.35rem; animation:hintNudge 1.4s ease-in-out infinite; filter:drop-shadow(0 0 5px var(--bg));}
+  .play-hint .on-touch{display:none;}
+  @media (hover:none){ .play-hint .on-touch{display:inline;} .play-hint .on-mouse{display:none;} }
+  @keyframes hintNudge{ 50%{transform:translateY(6px);} }
   /* the footer text sits on a photo: a soft glow in the page colour keeps it readable */
   .play-hint, .foot-cta a.mail, .foot-links a, .foot-meta{text-shadow:0 0 14px var(--bg), 0 0 14px var(--bg);}
   .foot-media::after{background:linear-gradient(180deg, color-mix(in srgb, var(--bg) 15%, transparent) 0%, color-mix(in srgb, var(--bg) 60%, transparent) 50%, var(--bg) 97%);}
@@ -613,7 +617,7 @@
     .foot-cta h2{font-size:2.55rem; line-height:0.94; margin-bottom:1.25rem; overflow-wrap:anywhere;}
     .foot-cta a.mail{font-size:1.05rem; word-break:break-all; display:inline-block; color:var(--ink); border-bottom-color:currentColor;}
     /* keep the footer text readable by softening the whole photo, not boxing the text */
-    .foot-media::after{background:linear-gradient(180deg, transparent 0%, color-mix(in srgb, var(--bg) 62%, transparent) 38%, color-mix(in srgb, var(--bg) 74%, transparent) 70%, var(--bg) 100%);}
+    .foot-media::after{background:linear-gradient(180deg, transparent 0%, color-mix(in srgb, var(--bg) 66%, transparent) 26%, color-mix(in srgb, var(--bg) 74%, transparent) 70%, var(--bg) 100%);}
     .foot-links{justify-content:center; gap:1rem 1.3rem; flex-wrap:wrap;}
     .foot-meta{justify-content:center; text-align:center; margin-top:2.8rem;}
     .pill-btn{max-width:100%; min-height:44px; padding:0.6em 0.55em 0.6em 0.9em; font-size:0.75rem; letter-spacing:0.04em; line-height:1.15; white-space:normal; text-align:left;}
@@ -690,7 +694,6 @@
   .quote{margin:3rem auto 0; max-width:46rem; text-align:center;}
   .quote blockquote{margin:0;}
   .quote p{margin:0; font-style:italic; font-size:clamp(1.25rem,2.6vw,1.75rem); line-height:1.4; text-wrap:balance;}
-  .quote p.more{margin-top:1rem; font-size:clamp(1rem,1.8vw,1.1rem); color:var(--ink-soft);}
   .quote figcaption{margin-top:1.3rem; font-family:var(--font-mono); font-size:0.78rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--matcha);}
 
   /* ---------- RESULTS ---------- */
@@ -737,7 +740,7 @@
   <nav class="links nav-mobile-hide">
     <a href="#results">Results</a>
     <a href="#work">Work</a>
-    <a href="#now">Poda</a>
+    <a href="#now">What I do</a>
     <a href="#services">Services</a>
     <a href="#about">About</a>
     <a class="pill-btn" href="mailto:fatimamuhammadshafik@gmail.com?subject=Project%20enquiry" data-mail>Get in touch <span class="ring">&nearr;</span></a>
@@ -767,7 +770,7 @@
         <span><i style="--d:0.18" class="accent">MUHAMMAD</i></span>
       </h1>
       <p class="hero-role">I turn DTC visitors into subscribers and buyers.</p>
-      <p class="hero-sub">Creative Lead. I led email, Shopify, creators and AI art direction for <a href="https://drinkpoda.com" target="_blank" rel="noopener">Poda</a>.</p>
+      <p class="hero-sub">I do email, Shopify, creators and AI art direction for brands.</p>
       <p class="hero-quote">I make products look like they have a personality problem, in a good way.</p>
       <div class="hero-cta">
         <a class="pill-btn" href="mailto:fatimamuhammadshafik@gmail.com?subject=Project%20enquiry" data-mail>Get in touch <span class="ring">&nearr;</span></a>
@@ -813,7 +816,7 @@
           <span class="eyebrow">Results &middot; Poda</span>
           <h2>Numbers,<br>not moodboards.</h2>
         </div>
-        <p class="reveal reveal-text" style="--i:1">What changed after I took over email, sign-up and creator outreach at Poda. Pulled straight from Klaviyo and the creator database.</p>
+        <p class="reveal reveal-text" style="--i:1">What changed when I worked on email, sign-up and creator outreach for Poda, a matcha brand. Pulled straight from Klaviyo and the creator database.</p>
       </div>
       <div class="kpis reveal-stagger">
         <div class="kpi reveal" style="--i:0"><div class="num">+285%</div><div class="lab">Email-attributed revenue</div><div class="sub">Sep 19 to Oct 19, 2026, vs the 30 days before</div></div>
@@ -840,7 +843,6 @@
       <figure class="quote reveal">
         <blockquote>
           <p>&ldquo;she communicated clearly, asked good questions when a brief was unclear, and was comfortable juggling several projects at once in a fast-moving startup.&rdquo;</p>
-          <p class="more">&ldquo;&hellip;showed up prepared, and kept our shared task tracker up to date so i always knew where things stood.&rdquo;</p>
         </blockquote>
         <figcaption>Mujtaba Waseem, founder of Poda</figcaption>
       </figure>
@@ -858,7 +860,7 @@
       </div>
 
       <div class="work-group-head reveal">
-        <h3>Poda &middot; Creative Lead</h3><span class="rule"></span><span class="count">11 projects</span>
+        <h3>Poda &middot; Matcha brand</h3><span class="rule"></span><span class="count">11 projects</span>
       </div>
       <div class="work-grid feature reveal-stagger">
         <a class="work-card reveal" style="--i:0" href="https://www.behance.net/gallery/257314227/Poda-Storytelling-Email-Sign-Up-Form-Klaviyo-CRO" target="_blank" rel="noopener">
@@ -912,7 +914,7 @@
       </div>
 
       <div class="work-group-head reveal">
-        <h3>Before Poda: Illustration &amp; Graphics</h3><span class="rule"></span><span class="count">5 projects</span>
+        <h3>Illustration &amp; Graphics</h3><span class="rule"></span><span class="count">5 projects</span>
       </div>
       <div class="work-grid small reveal-stagger">
         <a class="work-card reveal" style="--i:0" href="https://www.behance.net/gallery/224381669/Cat-Themed-Sticker-Pack" target="_blank" rel="noopener">
@@ -954,21 +956,21 @@
     <div class="wrap">
       <div class="section-head">
         <div class="reveal reveal-text" style="--i:0">
-          <span class="eyebrow">Creative Lead &middot; Poda</span>
-          <h2>What I&nbsp;did at Poda.</h2>
+          <span class="eyebrow">What I do</span>
+          <h2>For brands, end to end.</h2>
         </div>
-        <p class="now-intro reveal reveal-text" style="--i:1; margin:0;">Never a single-lane design role: one voice across every channel.</p>
+        <p class="now-intro reveal reveal-text" style="--i:1; margin:0;">One voice across every channel a customer meets.</p>
       </div>
 
       <div class="sheet-grid reveal-stagger">
         <article class="frame reveal" style="--i:0"><h3>Email</h3><p>Klaviyo flows and campaigns: strategy, copy, build and the read afterwards.</p></article>
-        <article class="frame reveal" style="--i:1"><h3>Sign-up &amp; CRO</h3><p>A form that hit 6.4% in its best 30 days, and pages built around real objections.</p></article>
-        <article class="frame reveal" style="--i:2"><h3>Creators</h3><p>Custom briefs and personal follow-ups. 26% &rarr; 83% delivery on gifted product.</p></article>
+        <article class="frame reveal" style="--i:1"><h3>Sign-up &amp; CRO</h3><p>Forms and pages built around real objections. 6.4% sign-up rate in the best 30 days for Poda.</p></article>
+        <article class="frame reveal" style="--i:2"><h3>Creators</h3><p>Custom briefs and personal follow-ups. Delivery went 26% &rarr; 83% for Poda.</p></article>
         <article class="frame reveal" style="--i:3"><h3>AI art direction</h3><p>Alt bar and family shoots: casting, wardrobe, set, light and product placement.</p></article>
         <article class="frame reveal" style="--i:4"><h3>Social &amp; video</h3><p>Storytelling carousels with big, scroll-stopping type, plus short edits for Reels.</p></article>
         <article class="frame reveal" style="--i:5"><h3>Shopify</h3><p>Homepage and landing pages, coded in Liquid, HTML, CSS and JS.</p></article>
-        <article class="frame reveal" style="--i:6"><h3>Brand &amp; copy</h3><p>A candid, flash-heavy look, and words that never sounded corporate.</p></article>
-        <article class="frame reveal" style="--i:7"><h3>Linda &amp; Gary</h3><p>A deadpan comic series: one actor, two fish masks, 35 skits. <span class="handle">@linda.and.gary</span></p></article>
+        <article class="frame reveal" style="--i:6"><h3>Brand &amp; copy</h3><p>A candid, flash-heavy look, and words that never sound corporate.</p></article>
+        <article class="frame reveal" style="--i:7"><h3>Linda &amp; Gary</h3><p>A deadpan comic series for Poda: one actor, two fish masks, 35 skits. <span class="handle">@linda.and.gary</span></p></article>
       </div>
     </div>
   </section>
@@ -1039,7 +1041,7 @@
   </div>
   <div class="wrap">
     <div class="foot-cta reveal">
-      <span class="play-hint">&#9654; Tap the title to play</span>
+      <span class="play-hint" id="foot-play-hint" aria-hidden="true"><span class="on-mouse">Click this to play</span><span class="on-touch">Tap this to play</span><svg viewBox="0 0 44 46" width="44" height="46" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10C20 4 33 14 31 40"/><path d="M20 30l11 12 10-13"/></svg></span>
       <h2 id="foot-play-trigger" role="button" tabindex="0" aria-label="Play background video">Let's make<br>something.</h2>
       <a class="mail" href="mailto:fatimamuhammadshafik@gmail.com">fatimamuhammadshafik@gmail.com</a>
       <div style="margin-top:1.6rem;"><a class="pill-btn" style="padding:0.65em 0.65em 0.65em 1.3em; font-size:0.75rem;" href="mailto:fatimamuhammadshafik@gmail.com?subject=Project%20enquiry" data-mail>Get in touch <span class="ring">&nearr;</span></a></div>
@@ -1189,6 +1191,7 @@
           });
         };
         trigger.addEventListener('click', activateFootMedia);
+        document.getElementById('foot-play-hint').addEventListener('click', activateFootMedia);
         trigger.addEventListener('touchend', function(e){
           e.preventDefault();
           activateFootMedia();
@@ -1468,7 +1471,7 @@ var D={
  'Custom Shopify Landing Page Design + Development':{tag:'Service',text:'A Shopify page built around why people don\'t buy, written, designed and coded by one person.',tiers:[['Starter','US$450','7 days',['1 product or landing page','Built in your theme, mobile-ready','1 revision']],['Standard','US$1,100','10 days',['Page plus copy written for you','5 customer objections answered','2 revisions']],['Advanced','US$1,600','14 days',['Page, copy and custom animation','Speed check so it stays fast on phones','3 revisions']]]},
  'AI Product Shoots for CPG Brands':{tag:'Service',text:'Your product in a real-looking scene, without booking a studio.',tiers:[['Starter','US$175','4 days',['5 images, 1 scene','Concept and art direction','1 revision']],['Standard','US$500','6 days',['10 images, 2 scenes','Website and social crops','2 revisions']],['Advanced','US$800','8 days',['20 images, 3 scenes, 2 motion clips','Mini brief for your next real shoot','3 revisions']]]},
  'Email Campaign Design for Ecommerce Brands':{tag:'Service',text:'Klaviyo flows that sound like a person wrote them, built live in your account.',tiers:[['Starter','US$150','5 days',['Welcome flow, 3 emails','Copy, design and build','1 revision']],['Standard','US$450','7 days',['Welcome + abandoned cart, 6 emails','Sign-up form tweak','2 revisions']],['Advanced','US$750','10 days',['9 emails incl. post-purchase','Segmentation and 30-day results check','3 revisions']]]},
- illustration:{title:'Illustration',tag:'Before Poda · since 2022',text:'Portraits, characters, comics and posters. Tap any piece to zoom into the brushwork.',wall:WALL}
+ illustration:{title:'Illustration',tag:'Since 2022',text:'Portraits, characters, comics and posters. Tap any piece to zoom into the brushwork.',wall:WALL}
 };
 var order=Object.keys(D);
 var sheet=document.getElementById('fxSheet'),body=document.getElementById('fxBody'),crumb=document.getElementById('fxCrumb');
@@ -1629,7 +1632,7 @@ function follow(t,ms){var mine=scene;setTimeout(function(){if(mine!==scene||hush
 function listen(){var on=sounding();if(on){clearLines();clearTimeout(hideT);bubble.classList.add('hide');}else if(loud)quietUntil=performance.now()+1500;loud=on;}
 ['play','playing','pause','ended','volumechange','emptied'].forEach(function(n){document.addEventListener(n,listen,true);});
 lastLine=bubble.textContent;topicNow='.hero';shownAt=performance.now();
-var LINES=[['.hero','Hi!! I\'m a slime. Fatima designs, draws, codes and directs. I mostly just jiggle.'],['#films','That\'s me!! In all eight. I do my own stunts.'],['#results','These numbers are real. I checked. With my eyes. I have two.'],['#work','her work!! emails, creators, websites, shoots. click a card, I dare you.'],['#process','Thirty hours of drawing in ten seconds. I can\'t even hold a pencil.'],['#now','what she did at Poda. all of it. I\'m tired just reading it.'],['#services','Shopify pages, AI shoots, Klaviyo. She\'s good. I\'m biased. And green.'],['#about','Psychology degree. She knows why you buy things. She knows why I\'m sticky.'],['#contact','Email her. Do it. I\'ll wait. I\'m a slime, I have time.']];
+var LINES=[['.hero','Hi!! I\'m a slime. Fatima designs, draws, codes and directs. I mostly just jiggle.'],['#films','That\'s me!! In all eight. I do my own stunts.'],['#results','These numbers are real. I checked. With my eyes. I have two.'],['#work','her work!! emails, creators, websites, shoots. click a card, I dare you.'],['#process','Thirty hours of drawing in ten seconds. I can\'t even hold a pencil.'],['#now','what she does for brands. all of it. I\'m tired just reading it.'],['#services','Shopify pages, AI shoots, Klaviyo. She\'s good. I\'m biased. And green.'],['#about','Psychology degree. She knows why you buy things. She knows why I\'m sticky.'],['#contact','Email her. Do it. I\'ll wait. I\'m a slime, I have time.']];
 var MAD=[['hey.','excuse me?','ow. rude.','who keeps touching me'],['HEY. stop.','I\'m telling Fatima','I am NOT a stress ball','do that again and see what happens'],['I\'m literally a slime what do you WANT','I bite. (I don\'t have teeth) (I\'ll figure it out)','my therapist will hear about this','you\'re on thin ice. I\'m on a portfolio.'],['THAT\'S IT.','I\'m so mad I\'m turning red','*aggressive jiggling*','I have NEVER been so disrespected']];
 var FAINT=['oh no... the clicking... it\'s too much...','tell Fatima... she was a great designer...','*dramatically faints*','I see a light... it\'s a hover state...','goodbye cruel portfolio'];
 var REVIVE=['jk I\'m fine','I\'m back. did you miss me','that was a test. you failed.','resurrected. still mad.'];
@@ -1717,7 +1720,7 @@ if(window.THREE&&THREE.GLTFLoader){
     var card=el.closest('.work-card,.service-card');if(card){var h=card.querySelector('h3'),k=h&&h.textContent.trim();if(card.classList.contains('service-card'))return k+'? click it. see the prices. no hidden fees, unlike my emotional baggage.';return HOV[k]||(k+'. click it. it opens right here. magic.');}
     var kp=el.closest('.kpi');if(kp){var n=(kp.querySelector('.num')||kp).textContent.trim();return n+'. a real number from a real dashboard. I\'m so proud I could jiggle.';}
     if(el.closest('#fxVid,.fx-process'))return 'thirty hours of drawing squished into ten seconds. I can\'t even hold a pencil.';
-    if(el.closest('#now .frame'))return 'stuff she did at Poda. yes, one person. I checked.';
+    if(el.closest('#now .frame'))return 'stuff she does for brands. yes, one person. I checked.';
     if(el.closest('#about img'))return 'that\'s Fatima!! the human. the legend. my creator. (she didn\'t make me)';
     var a=el.closest('a');if(a){var t=a.textContent.trim().replace(/\s+/g,' ').slice(0,40);if(/^mailto:|mail\.google/.test(a.getAttribute('href')||''))return 'her email!! click it. tell her the slime sent you.';if(/linkedin/i.test(a.href))return 'LinkedIn. very professional. I\'m not allowed on there.';if(/behance/i.test(a.href))return 'Behance. more of her stuff. I\'m not on it. yet.';if(/wa\.me|whatsapp/i.test(a.href))return 'WhatsApp her. she replies fast. faster than me.';if(t)return '"'+t+'". it\'s a link. it goes places. unlike me.';}
     if(el.closest('button'))return 'a button. it does button things. press it.';
